@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "cars": [
     {
       "id": "graz-8-2024",
@@ -510,11 +510,11 @@
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 26,
+    "toolCalls": 14,
     "sources": 8,
-    "listingsOpened": 9,
-    "tokensLowK": 90,
-    "tokensHighK": 150
+    "listingsOpened": 0,
+    "tokensLowK": 40,
+    "tokensHighK": 70
   },
   "removed": []
 }
