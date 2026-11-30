@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "cars": [
     {
       "id": "graz-8-2024",
@@ -24,32 +24,6 @@
       "notes": [
         "Registered 8/2024, the month Berlin switched to HW4: ask for a photo of Controls › Software",
         "Listing says 40 000 km, ad text says 29 000 km"
-      ],
-      "firstSeen": null
-    },
-    {
-      "id": "feldkirchen-9-2024",
-      "url": "https://www.autoscout24.de/angebote/1b10aef4-4453-47bf-a70c-9e4482e5a71d",
-      "source": "autoscout24",
-      "title": "Model Y Long Range AWD",
-      "version": "Long Range",
-      "juniper": false,
-      "price": 41000,
-      "firstReg": "9/2024",
-      "km": 37000,
-      "country": "AT",
-      "town": "Feldkirchen",
-      "plate": "FE",
-      "seller": "Private seller",
-      "sellerType": "private",
-      "distanceKm": 400,
-      "hw4": "seller",
-      "autopilot": null,
-      "photo": "https://prod.pictures.autoscout24.net/listing-images/1b10aef4-4453-47bf-a70c-9e4482e5a71d_49371b43-aca4-4b79-8e8f-9db2ef7e1726.jpg/720x540.webp",
-      "swPhoto": null,
-      "notes": [
-        "Seller writes \"HW4\" in the ad; VAT can be shown",
-        "Mostly charged at home"
       ],
       "firstSeen": null
     },
@@ -332,7 +306,7 @@
       "title": "Model Y Long Range AWD 75 kWh",
       "version": "Long Range",
       "juniper": true,
-      "price": 55000,
+      "price": 54900,
       "firstReg": "6/2026",
       "km": 650,
       "country": "AT",
@@ -352,8 +326,8 @@
       "firstSeen": null,
       "vatInvoice": true,
       "priceWas": {
-        "price": 54500,
-        "until": "2026-11-17"
+        "price": 55000,
+        "until": "2026-11-29"
       }
     },
     {
@@ -493,6 +467,32 @@
         "First owner, service book, not crashed, VAT can be deducted"
       ],
       "firstSeen": "2026-11-27"
+    },
+    {
+      "id": "nove-zamky-10-2026",
+      "url": "https://www.autobazar.eu/en/detail/tesla-model-y-long-range-dual-motor/Ae35sQnX4Zk/",
+      "source": "autobazar.eu",
+      "title": "Model Y Long Range Dual Motor",
+      "version": "Long Range",
+      "juniper": true,
+      "price": 54990,
+      "firstReg": "10/2026",
+      "km": 10,
+      "country": "SK",
+      "town": "Nové Zámky",
+      "plate": "NZ",
+      "seller": "Kristian (broker)",
+      "sellerType": "dealer",
+      "distanceKm": 0,
+      "hw4": "juniper",
+      "autopilot": null,
+      "photo": "https://img.autobazar.eu/foto/MTIwMHg5MDAvZmlsdGVyczpxdWFsaXR5KDg1KTpmb3JtYXQoanBnKS9hZXU=/Ynjvp0_1Q_fss?st=YItyPJY5GfPejf6E7W77nj9osk30jhlraZBmBIBjaWU&ts=1795974547&e=0",
+      "swPhoto": null,
+      "notes": [
+        "Grey, practically new with 10 km; the seller arranges financing and transport",
+        "Ad says full factory warranty, not crashed, not repainted; no VIN shown"
+      ],
+      "firstSeen": "2026-11-30"
     }
   ],
   "leftOut": [
@@ -503,18 +503,18 @@
   "alsoChecked": [
     "DriveTesla.sk: no Juniper or AWD 2024+ car left (only 2022–2023 cars and two RWD 2024 cars)",
     "AAA Auto SK and CZ: the AWD cars have VINs from before the HW4 switch, and the rest are RWD",
-    "Autobazar.eu: 2024 AWD cars are from before 8/2024, over 70 000 km or already listed; a 2026 Long Range AWD in Galanta (58 190 €) is over the 57 000 € limit",
+    "Autobazar.eu: 2024 AWD cars are from before 8/2024, over 70 000 km or already listed; a 2026 Long Range AWD in Galanta (57 940 €) is over the 57 000 € limit",
     "Autobazar.eu: a 2024 Performance AWD in Trenčín (41 900 €, 45 000 km, import dealer) has no VIN, registration month or photos, so HW4 cannot be judged; not listed",
     "Bazoš.sk: only RWD cars, cars from before 8/2024 or over 70 000 km, and a 75 000 km Košice car with HW3",
     "Bazoš.cz: other Model Y ads are accessories, RWD, 2022–2023 cars, cars from before 8/2024 or over 70 000 km"
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 14,
+    "toolCalls": 24,
     "sources": 8,
-    "listingsOpened": 0,
-    "tokensLowK": 40,
-    "tokensHighK": 70
+    "listingsOpened": 4,
+    "tokensLowK": 70,
+    "tokensHighK": 110
   },
   "removed": []
 }

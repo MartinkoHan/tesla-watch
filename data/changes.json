@@ -1,7 +1,61 @@
 {
-  "date": "2026-11-29",
-  "since": "2026-11-28",
-  "new": [],
-  "price": [],
-  "sold": []
+  "date": "2026-11-30",
+  "since": "2026-11-29",
+  "new": [
+    "nove-zamky-10-2026"
+  ],
+  "price": [
+    {
+      "id": "baden-6-2026",
+      "from": 55000
+    }
+  ],
+  "sold": [
+    {
+      "id": "feldkirchen-9-2024",
+      "url": "https://www.autoscout24.de/angebote/1b10aef4-4453-47bf-a70c-9e4482e5a71d",
+      "source": "autoscout24",
+      "title": "Model Y Long Range AWD",
+      "version": "Long Range",
+      "juniper": false,
+      "price": 41000,
+      "firstReg": "9/2024",
+      "km": 37000,
+      "country": "AT",
+      "town": "Feldkirchen",
+      "plate": "FE",
+      "seller": "Private seller",
+      "sellerType": "private",
+      "distanceKm": 400,
+      "hw4": "seller",
+      "autopilot": null,
+      "photo": "https://prod.pictures.autoscout24.net/listing-images/1b10aef4-4453-47bf-a70c-9e4482e5a71d_49371b43-aca4-4b79-8e8f-9db2ef7e1726.jpg/720x540.webp",
+      "swPhoto": null,
+      "notes": [
+        "Seller writes \"HW4\" in the ad; VAT can be shown",
+        "Mostly charged at home"
+      ],
+      "firstSeen": null,
+      "countryName": "Austria",
+      "fees": 400,
+      "transport": 350,
+      "newForTax": false,
+      "vat": 0,
+      "vatWorst": null,
+      "vatBest": null,
+      "vatNote": null,
+      "total": 41750,
+      "totalWorst": null,
+      "totalBest": null,
+      "overCap": 0,
+      "hw4Label": "HW4 according to the seller",
+      "hw4Tone": "good",
+      "apLabel": "FSD not mentioned",
+      "apTone": "plain",
+      "modelLabel": "2024 model, before Juniper",
+      "sellerLabel": "Private seller",
+      "isNew": false,
+      "removedReason": null
+    }
+  ]
 }
