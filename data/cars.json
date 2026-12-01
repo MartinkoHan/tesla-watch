@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "cars": [
     {
       "id": "graz-8-2024",
@@ -78,34 +78,6 @@
         "Registered 8/2024, right at the HW4 changeover"
       ],
       "firstSeen": null
-    },
-    {
-      "id": "praha-12-2024",
-      "url": "https://auto.bazos.cz/inzerat/224540526/tesla-model-y-performance-393-kw-2025-kuze.php",
-      "source": "bazos.cz",
-      "title": "Model Y Performance Dual Motor AWD",
-      "version": "Performance",
-      "juniper": false,
-      "price": 43117,
-      "firstReg": "12/2024",
-      "km": 36970,
-      "country": "CZ",
-      "town": "Praha",
-      "plate": "A",
-      "seller": "Prodej mi Káru (dealer, Bazoš.cz)",
-      "sellerType": "dealer",
-      "distanceKm": 330,
-      "hw4": "likely",
-      "autopilot": null,
-      "photo": null,
-      "swPhoto": null,
-      "notes": [
-        "1 049 900 Kč (≈ 24.35 Kč/€); Czech car, 1st owner, full service history",
-        "Cebia report and paint-thickness measurement available; Tesla warranty to 7/2027",
-        "Photos checked on 8 Nov: no visible damage"
-      ],
-      "firstSeen": null,
-      "photoNote": "Bazoš.cz doesn't allow its photos elsewhere. Open the ad to see them"
     },
     {
       "id": "hamm-10-2024",
@@ -413,35 +385,6 @@
       "firstSeen": "2026-11-17"
     },
     {
-      "id": "trutnov-10-2024",
-      "url": "https://auto.bazos.cz/inzerat/226991546/tesla-model-y-performance.php",
-      "source": "bazos.cz",
-      "title": "Model Y Performance AWD, Quicksilver",
-      "version": "Performance",
-      "juniper": false,
-      "price": 40077,
-      "firstReg": "10/2024",
-      "km": 28875,
-      "country": "CZ",
-      "town": "Trutnov",
-      "plate": "H",
-      "seller": "Private seller (Bazoš.cz)",
-      "sellerType": "private",
-      "vatInvoice": true,
-      "distanceKm": 450,
-      "hw4": "confirmed",
-      "autopilot": null,
-      "photo": null,
-      "photoNote": "Bazoš.cz doesn't allow its photos elsewhere. Open the ad to see them",
-      "swPhoto": null,
-      "notes": [
-        "The seller's screen photo shows VIN XP7YGCEL4RB489681, a Berlin build after the HW4 switch, and 28 875 km",
-        "First owner, bought in Czechia, tow bar, summer tyres, battery warranty to 10/2032",
-        "980 000 Kč, VAT deductible; the ad gives no registration month, so 10/2024 is taken from the warranty date"
-      ],
-      "firstSeen": "2026-11-27"
-    },
-    {
       "id": "trencin-9-2024",
       "url": "https://www.autobazar.eu/en/detail/tesla-model-y-75kwh-performance-awd-514-hp-a/Aekw74OG722/",
       "source": "autobazar.eu",
@@ -493,12 +436,38 @@
         "Ad says full factory warranty, not crashed, not repainted; no VIN shown"
       ],
       "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "koenigsbrunn-9-2025",
+      "url": "https://www.autoscout24.de/angebote/d8b53427-7b48-49a5-b0a2-2f19ed0a5787",
+      "source": "autoscout24",
+      "title": "Model Y Juniper Long Range Dual AWD",
+      "version": "Long Range",
+      "juniper": true,
+      "price": 52550,
+      "firstReg": "9/2025",
+      "km": 18450,
+      "country": "DE",
+      "town": "Königsbrunn",
+      "plate": "A",
+      "seller": "Auto Hecht e.K. (dealer)",
+      "sellerType": "dealer",
+      "distanceKm": 640,
+      "hw4": "juniper",
+      "autopilot": null,
+      "photo": "https://prod.pictures.autoscout24.net/listing-images/d8b53427-7b48-49a5-b0a2-2f19ed0a5787_daf30401-6670-440b-b8ba-4a8505143dda.jpg/720x540.webp",
+      "swPhoto": "https://prod.pictures.autoscout24.net/listing-images/d8b53427-7b48-49a5-b0a2-2f19ed0a5787_9125b459-0199-4827-a105-65687d99b66b.jpg/720x540.webp",
+      "notes": [
+        "Quicksilver with white leather, first owner, German car, not a rental",
+        "Tesla warranty to 9/2029; ad says accident-free",
+        "Software screen photo shows the AI4 computer"
+      ],
+      "firstSeen": "2026-12-01"
     }
   ],
   "leftOut": [
-    "Four US imports in Prague on Bazoš.cz: a 2024 Long Range at 689 000 Kč with a US-built VIN and Ukrainian plates, two 2024 Long Range AWD at 600 000–650 000 Kč and a 2025 Performance at 920 000 Kč, all sold as imported from the USA",
-    "An exdrazby.cz auction Juniper (a public tender on Bazoš.cz)",
-    "A Long Range from 11/2024 in Rhauderfehn, DE (39 400 €): its Software screen shows HW3 (VIN XP7YGCEK6RB299565)"
+    "Three US imports in Prague on Bazoš.cz: a 2024 Long Range at 689 000 Kč with a US-built VIN and Ukrainian plates, and two 2024 Long Range AWD at 600 000–650 000 Kč, all sold as imported from the USA",
+    "An exdrazby.cz auction Juniper (a public tender on Bazoš.cz)"
   ],
   "alsoChecked": [
     "DriveTesla.sk: no Juniper or AWD 2024+ car left (only 2022–2023 cars and two RWD 2024 cars)",
@@ -510,11 +479,11 @@
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 24,
+    "toolCalls": 28,
     "sources": 8,
-    "listingsOpened": 4,
-    "tokensLowK": 70,
-    "tokensHighK": 110
+    "listingsOpened": 6,
+    "tokensLowK": 80,
+    "tokensHighK": 130
   },
   "removed": []
 }
