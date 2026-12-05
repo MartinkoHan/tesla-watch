@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "cars": [
     {
       "id": "graz-8-2024",
@@ -191,7 +191,7 @@
       "title": "Model Y Long Range AWD 75 kWh",
       "version": "Long Range",
       "juniper": true,
-      "price": 54900,
+      "price": 54000,
       "firstReg": "6/2026",
       "km": 650,
       "country": "AT",
@@ -211,8 +211,8 @@
       "firstSeen": null,
       "vatInvoice": true,
       "priceWas": {
-        "price": 55000,
-        "until": "2026-11-29"
+        "price": 54900,
+        "until": "2026-12-04"
       }
     },
     {
@@ -375,26 +375,81 @@
         "The ad text says pearl white but the photos show a silver-grey car; no damage visible"
       ],
       "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "kosice-7-2025",
+      "url": "https://www.autobazar.eu/en/detail/tesla-model-y-75kwh-long-range-awd-258kw351hp-a/Ae2y4fQPFDR/",
+      "source": "autobazar.eu",
+      "title": "Model Y Long Range AWD 75 kWh",
+      "version": "Long Range",
+      "juniper": true,
+      "price": 54990,
+      "firstReg": "7/2025",
+      "km": 24000,
+      "country": "SK",
+      "town": "Košice",
+      "plate": "KE",
+      "seller": "Michal (dealer)",
+      "sellerType": "dealer",
+      "distanceKm": 0,
+      "hw4": "juniper",
+      "autopilot": null,
+      "photo": "https://img.autobazar.eu/foto/MTIwMHg5MDAvZmlsdGVyczpxdWFsaXR5KDg1KTpmb3JtYXQoanBnKS9hZXU=/fqmUj-aKu_fss?st=ND84p5j9wExfhyF3wRH6i98nZFKxNmn5P5Nr0Bpj5sQ&ts=1793908388&e=0",
+      "swPhoto": null,
+      "notes": [
+        "First owner, full service history, under warranty",
+        "45 520 € if you can deduct VAT",
+        "Was gone from Autobazar on 4 Dec and is live again; seller and price unchanged"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "bischofsheim-4-2025",
+      "url": "https://www.autoscout24.de/angebote/1f2d4e43-8e19-41ad-84eb-164335d9c50e",
+      "source": "autoscout24",
+      "title": "Model Y Long Range Dual Motor AWD",
+      "version": "Long Range",
+      "juniper": true,
+      "price": 46000,
+      "firstReg": "4/2025",
+      "km": 12000,
+      "country": "DE",
+      "town": "Bischofsheim",
+      "plate": "GG",
+      "seller": "Private seller",
+      "sellerType": "private",
+      "distanceKm": 810,
+      "hw4": "juniper",
+      "autopilot": null,
+      "photo": null,
+      "photoNote": "No photos in this ad yet",
+      "swPhoto": null,
+      "notes": [
+        "Ad posted on 4 Dec with no photos, description or VIN; ask for them before travelling",
+        "Ad lists 378 kW, so it may be a pre-facelift car registered late; check the design"
+      ],
+      "firstSeen": "2026-12-05"
     }
   ],
   "leftOut": [
     "Three US imports in Prague on Bazoš.cz: a 2024 Long Range at 689 000 Kč with a US-built VIN and Ukrainian plates, and two 2024 Long Range AWD at 600 000–650 000 Kč, all sold as imported from the USA"
   ],
   "alsoChecked": [
-    "DriveTesla.sk: no Juniper or AWD 2024+ car left (only 2022–2023 cars and two RWD 2024 cars)",
+    "DriveTesla.sk: no Juniper or AWD 2024+ car (only 2022–2023 cars and one RWD 2024 car)",
     "AAA Auto SK and CZ: the AWD cars have VINs from before the HW4 switch, and the rest are RWD",
     "Autobazar.eu: 2024 AWD cars are from before 8/2024, over 70 000 km or already listed; a 2026 Long Range AWD in Galanta (57 940 €) is over the 57 000 € limit",
-    "Bazoš.sk: only RWD cars, cars from before 8/2024 or over 70 000 km, and a 75 000 km Košice car with HW3",
-    "Bazoš.cz: other Model Y ads are accessories, RWD, 2022–2023 cars, cars from before 8/2024 or over 70 000 km",
-    "Autobazar.eu: a 2024 Performance AWD in Trenčín (42 500 €, 45 000 km, import dealer) has no VIN or registration month, and the ad only says \"HW4 software\"; not listed"
+    "Autobazar.eu: a 2024 Performance AWD from a dealer near Trenčín (42 500 €, 45 000 km; also on Bazoš.cz at 1 030 000 Kč) has no VIN or registration month, and the ad only says \"HW4 software\"; not listed",
+    "Bazoš.sk: only RWD cars, cars from before 8/2024 or over 70 000 km, and HW3 cars",
+    "Bazoš.cz: a new 2024 Performance AWD in Znojmo (955 000 Kč, about 39 140 €, 61 500 km, Berlin-built, ad says HW4) gives no registration month; not listed, worth a look",
+    "Bazoš.cz: other Model Y ads are accessories, RWD, 2022–2023 cars, cars from before 8/2024 or over 70 000 km"
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 24,
-    "sources": 8,
-    "listingsOpened": 6,
-    "tokensLowK": 70,
-    "tokensHighK": 110
+    "toolCalls": 38,
+    "sources": 9,
+    "listingsOpened": 12,
+    "tokensLowK": 90,
+    "tokensHighK": 140
   },
   "removed": []
 }
