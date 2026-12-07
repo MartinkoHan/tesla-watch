@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "cars": [
     {
       "id": "graz-8-2024",
@@ -446,16 +446,11 @@
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 36,
+    "toolCalls": 14,
     "sources": 9,
-    "listingsOpened": 9,
-    "tokensLowK": 80,
-    "tokensHighK": 120
+    "listingsOpened": 2,
+    "tokensLowK": 40,
+    "tokensHighK": 70
   },
-  "removed": [
-    {
-      "id": "bischofsheim-4-2025",
-      "reason": "The seller edited the ad: it now says the car had a rear-end accident and side damage, and parts of the text are still placeholders (XXX km)."
-    }
-  ]
+  "removed": []
 }
