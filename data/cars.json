@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "cars": [
     {
       "id": "graz-8-2024",
@@ -81,32 +81,6 @@
       "firstSeen": null
     },
     {
-      "id": "galanta-6-2025",
-      "url": "https://www.autobazar.eu/en/detail/tesla-model-y-2025-long-range-awd-biely-interier-eap-servis-5-rocna-zaruka/AmX4ffKzfzG/",
-      "source": "autobazar.eu",
-      "title": "Model Y Long Range AWD, white interior",
-      "version": "Long Range",
-      "juniper": true,
-      "price": 56890,
-      "firstReg": "6/2025",
-      "km": 24627,
-      "country": "SK",
-      "town": "Galanta",
-      "plate": "GA",
-      "seller": "EV STORE (dealer)",
-      "sellerType": "dealer",
-      "distanceKm": 0,
-      "hw4": "juniper",
-      "autopilot": "enhanced",
-      "photo": "https://img.autobazar.eu/foto/NTg2eDQ0MC9maWx0ZXJzOnF1YWxpdHkoOTApOmZvcm1hdCh3ZWJwKTp3YXRlcm1hcmsoYXNrL29vX1Zpb2ZXbV9mc3MsY2VudGVyLGNlbnRlciwwLDU1LG5vbmUpL2Fzaw==/nsV12u_BTn_fss?st=tCyy86g0XMUmCbF-hRL1LrlLKTfUY0Rjy7F-ZE2UzN4&ts=1793286961&e=0",
-      "swPhoto": null,
-      "notes": [
-        "Battery health 96 %; factory warranty to 06/2029",
-        "Dealer mentions FSD subscription at €49/month"
-      ],
-      "firstSeen": null
-    },
-    {
       "id": "wiener-neustadt-6-2025",
       "url": "https://www.autoscout24.de/angebote/01cc4ff5-fb07-4424-98a4-bb34db94dc76",
       "source": "autoscout24",
@@ -140,7 +114,7 @@
       "title": "Model Y Long Range Dual AWD",
       "version": "Long Range",
       "juniper": true,
-      "price": 53989,
+      "price": 53889,
       "firstReg": "6/2025",
       "km": 39300,
       "country": "AT",
@@ -156,7 +130,11 @@
       "notes": [
         "30 photos, white with black interior"
       ],
-      "firstSeen": null
+      "firstSeen": null,
+      "priceWas": {
+        "price": 53989,
+        "until": "2026-12-07"
+      }
     },
     {
       "id": "baden-6-2026",
@@ -408,12 +386,12 @@
       "id": "bratislava-3-2025",
       "url": "https://www.autobazar.eu/en/detail/tesla-model-y-75kwh-performance-awd-340kw462hp-a/Ae2q3kLZim6/",
       "source": "autobazar.eu",
-      "title": "Model Y Performance AWD",
-      "version": "Performance",
+      "title": "Model Y Launch Series AWD",
+      "version": "Long Range",
       "juniper": true,
-      "price": 55900,
+      "price": 51900,
       "firstReg": "3/2025",
-      "km": 22000,
+      "km": 21000,
       "country": "SK",
       "town": "Bratislava",
       "plate": "BA",
@@ -426,14 +404,19 @@
       "swPhoto": null,
       "notes": [
         "Launch series, first owner, imported, garaged, towbar and new winter wheels; ad says price is negotiable",
-        "Ad calls it Performance at 513 hp, but the VIN code is the same as Long Range AWD cars; check the trim",
-        "Ad says VAT can be deducted, so it may be a company sale; down from 57 900 € on 4 Dec"
+        "Ad no longer says Performance: it now says Launch series duomotor AWD, 513 hp, which matches Long Range AWD; VIN XP7YGCEK1SB609482",
+        "Ad says VAT can be deducted, so it may be a company sale; price was 57 900 € on 4 Dec, 55 900 € on 5 Dec"
       ],
-      "firstSeen": "2026-12-06"
+      "firstSeen": "2026-12-06",
+      "priceWas": {
+        "price": 55900,
+        "until": "2026-12-07"
+      }
     }
   ],
   "leftOut": [
-    "Four US imports on Bazoš.cz: three 2024 Long Range AWD / Performance cars sold as imported from the USA (600 000–689 000 Kč, one with Ukrainian plates), and a 2025 Performance from the USA at 899 000 Kč with a replaced front bumper"
+    "Four US imports on Bazoš.cz: three 2024 Long Range AWD / Performance cars sold as imported from the USA (600 000–689 000 Kč, one with Ukrainian plates), and a 2025 Performance from the USA at 899 000 Kč with a replaced front bumper",
+    "A 2025 Model Y AWD in Praha 5 on Bazoš.cz (930 000 Kč, about 38 140 €, 20 000 km) has generic text, no VIN, trim or registration month and a price far below similar cars; left out as suspicious"
   ],
   "alsoChecked": [
     "DriveTesla.sk: no Juniper or AWD 2024+ car (only 2022–2023 cars and one RWD 2024 car)",
@@ -446,11 +429,11 @@
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 14,
+    "toolCalls": 26,
     "sources": 9,
-    "listingsOpened": 2,
-    "tokensLowK": 40,
-    "tokensHighK": 70
+    "listingsOpened": 4,
+    "tokensLowK": 60,
+    "tokensHighK": 90
   },
   "removed": []
 }

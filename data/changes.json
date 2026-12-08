@@ -1,7 +1,63 @@
 {
-  "date": "2026-12-07",
-  "since": "2026-12-06",
+  "date": "2026-12-08",
+  "since": "2026-12-07",
   "new": [],
-  "price": [],
-  "sold": []
+  "price": [
+    {
+      "id": "arbing-6-2025",
+      "from": 53989
+    },
+    {
+      "id": "bratislava-3-2025",
+      "from": 55900
+    }
+  ],
+  "sold": [
+    {
+      "id": "galanta-6-2025",
+      "url": "https://www.autobazar.eu/en/detail/tesla-model-y-2025-long-range-awd-biely-interier-eap-servis-5-rocna-zaruka/AmX4ffKzfzG/",
+      "source": "autobazar.eu",
+      "title": "Model Y Long Range AWD, white interior",
+      "version": "Long Range",
+      "juniper": true,
+      "price": 56890,
+      "firstReg": "6/2025",
+      "km": 24627,
+      "country": "SK",
+      "town": "Galanta",
+      "plate": "GA",
+      "seller": "EV STORE (dealer)",
+      "sellerType": "dealer",
+      "distanceKm": 0,
+      "hw4": "juniper",
+      "autopilot": "enhanced",
+      "photo": "https://img.autobazar.eu/foto/NTg2eDQ0MC9maWx0ZXJzOnF1YWxpdHkoOTApOmZvcm1hdCh3ZWJwKTp3YXRlcm1hcmsoYXNrL29vX1Zpb2ZXbV9mc3MsY2VudGVyLGNlbnRlciwwLDU1LG5vbmUpL2Fzaw==/nsV12u_BTn_fss?st=tCyy86g0XMUmCbF-hRL1LrlLKTfUY0Rjy7F-ZE2UzN4&ts=1793286961&e=0",
+      "swPhoto": null,
+      "notes": [
+        "Battery health 96 %; factory warranty to 06/2029",
+        "Dealer mentions FSD subscription at €49/month"
+      ],
+      "firstSeen": null,
+      "countryName": "Slovakia",
+      "fees": 33,
+      "transport": 0,
+      "newForTax": false,
+      "vat": 0,
+      "vatWorst": null,
+      "vatBest": null,
+      "vatNote": null,
+      "total": 56923,
+      "totalWorst": null,
+      "totalBest": null,
+      "overCap": 1890,
+      "hw4Label": "HW4 (every Juniper has it)",
+      "hw4Tone": "good",
+      "apLabel": "Enhanced Autopilot",
+      "apTone": "good",
+      "modelLabel": "Juniper",
+      "sellerLabel": "Dealer",
+      "isNew": false,
+      "removedReason": null
+    }
+  ]
 }
