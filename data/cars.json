@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "cars": [
     {
       "id": "graz-8-2024",
@@ -166,33 +166,6 @@
         "price": 54900,
         "until": "2026-12-04"
       }
-    },
-    {
-      "id": "seitenstetten-1-2026",
-      "url": "https://www.autoscout24.de/angebote/03c7a1a2-d5e0-4044-ae36-f94596a55818",
-      "source": "autoscout24",
-      "title": "Model Y Long Range AWD 79 kWh",
-      "version": "Long Range",
-      "juniper": true,
-      "price": 55000,
-      "firstReg": "1/2026",
-      "km": 1000,
-      "country": "AT",
-      "town": "Seitenstetten",
-      "plate": "AM",
-      "seller": "Private seller",
-      "sellerType": "private",
-      "distanceKm": 230,
-      "hw4": "juniper",
-      "autopilot": null,
-      "photo": null,
-      "swPhoto": null,
-      "notes": [
-        "Ad has no photos",
-        "Exactly at your price cap"
-      ],
-      "firstSeen": null,
-      "photoNote": "No photos in this ad"
     },
     {
       "id": "nove-zamky-10-2026",
@@ -412,11 +385,66 @@
         "price": 55900,
         "until": "2026-12-07"
       }
+    },
+    {
+      "id": "laakirchen-3-2026",
+      "url": "https://www.autoscout24.de/angebote/3556b439-172b-4182-aa24-342f141b6f6b",
+      "source": "autoscout24",
+      "title": "Model Y Long Range AWD",
+      "version": "Long Range",
+      "juniper": true,
+      "price": 55000,
+      "firstReg": "3/2026",
+      "km": 14000,
+      "country": "AT",
+      "town": "Laakirchen",
+      "plate": "GM",
+      "seller": "Private seller",
+      "sellerType": "private",
+      "distanceKm": 310,
+      "hw4": "juniper",
+      "autopilot": null,
+      "photo": "https://prod.pictures.autoscout24.net/listing-images/3556b439-172b-4182-aa24-342f141b6f6b_a57a0675-cb5a-4880-bea8-f750b2bc80bb.jpg/720x540.webp",
+      "swPhoto": null,
+      "notes": [
+        "Seller is switching to the 7-seater; ad mentions a 0 % leasing offer at 526 € a month",
+        "Original 20-inch summer and 19-inch winter wheels; only 4 photos, taken in summer",
+        "Still registered, so the km will rise before a test drive"
+      ],
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "norderstedt-9-2025",
+      "url": "https://www.autoscout24.de/angebote/6f810c65-ffa4-4e4b-b271-db0c891899b4",
+      "source": "autoscout24",
+      "title": "Model Y Long Range AWD",
+      "version": "Long Range",
+      "juniper": true,
+      "price": 48900,
+      "firstReg": "9/2025",
+      "km": 14223,
+      "country": "DE",
+      "town": "Norderstedt",
+      "plate": "SE",
+      "seller": "Private seller",
+      "sellerType": "private",
+      "distanceKm": 1060,
+      "hw4": "juniper",
+      "autopilot": null,
+      "photo": "https://prod.pictures.autoscout24.net/listing-images/6f810c65-ffa4-4e4b-b271-db0c891899b4_38179f9d-b51d-40a1-84d5-a29f4138acd8.jpg/720x540.webp",
+      "swPhoto": null,
+      "notes": [
+        "White with black interior, five seats, inspection valid to 9/2028; ad says no accident",
+        "Sold privately on behalf of the owner; handover only after the financing bank agrees",
+        "Price is negotiable; the power field says 179 kW, so check that it really is the AWD"
+      ],
+      "firstSeen": "2026-12-09"
     }
   ],
   "leftOut": [
     "Four US imports on Bazoš.cz: three 2024 Long Range AWD / Performance cars sold as imported from the USA (600 000–689 000 Kč, one with Ukrainian plates), and a 2025 Performance from the USA at 899 000 Kč with a replaced front bumper",
-    "A 2025 Model Y AWD in Praha 5 on Bazoš.cz (930 000 Kč, about 38 140 €, 20 000 km) has generic text, no VIN, trim or registration month and a price far below similar cars; left out as suspicious"
+    "A 2025 Model Y AWD in Praha 5 on Bazoš.cz (930 000 Kč, about 37 980 €, 20 000 km), reposted under new names, has generic text, no VIN, trim or registration month and a price far below similar cars; left out as suspicious",
+    "A crashed 3/2025 Model Y (220 kW, 11 343 km) on Bazoš.cz and Bazoš.sk, sold with damage as shown in the photos"
   ],
   "alsoChecked": [
     "DriveTesla.sk: no Juniper or AWD 2024+ car (only 2022–2023 cars and one RWD 2024 car)",
@@ -429,9 +457,9 @@
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 26,
+    "toolCalls": 30,
     "sources": 9,
-    "listingsOpened": 4,
+    "listingsOpened": 6,
     "tokensLowK": 60,
     "tokensHighK": 90
   },
