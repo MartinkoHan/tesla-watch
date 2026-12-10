@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "cars": [
     {
       "id": "graz-8-2024",
@@ -393,9 +393,9 @@
       "title": "Model Y Long Range AWD",
       "version": "Long Range",
       "juniper": true,
-      "price": 55000,
+      "price": 53000,
       "firstReg": "3/2026",
-      "km": 14000,
+      "km": 14100,
       "country": "AT",
       "town": "Laakirchen",
       "plate": "GM",
@@ -411,7 +411,11 @@
         "Original 20-inch summer and 19-inch winter wheels; only 4 photos, taken in summer",
         "Still registered, so the km will rise before a test drive"
       ],
-      "firstSeen": "2026-12-09"
+      "firstSeen": "2026-12-09",
+      "priceWas": {
+        "price": 55000,
+        "until": "2026-12-09"
+      }
     },
     {
       "id": "norderstedt-9-2025",
@@ -457,11 +461,11 @@
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 30,
+    "toolCalls": 14,
     "sources": 9,
-    "listingsOpened": 6,
-    "tokensLowK": 60,
-    "tokensHighK": 90
+    "listingsOpened": 1,
+    "tokensLowK": 35,
+    "tokensHighK": 60
   },
   "removed": []
 }

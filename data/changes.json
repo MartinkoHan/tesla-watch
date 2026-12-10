@@ -1,58 +1,12 @@
 {
-  "date": "2026-12-09",
-  "since": "2026-12-08",
-  "new": [
-    "laakirchen-3-2026",
-    "norderstedt-9-2025"
-  ],
-  "price": [],
-  "sold": [
+  "date": "2026-12-10",
+  "since": "2026-12-09",
+  "new": [],
+  "price": [
     {
-      "id": "seitenstetten-1-2026",
-      "url": "https://www.autoscout24.de/angebote/03c7a1a2-d5e0-4044-ae36-f94596a55818",
-      "source": "autoscout24",
-      "title": "Model Y Long Range AWD 79 kWh",
-      "version": "Long Range",
-      "juniper": true,
-      "price": 55000,
-      "firstReg": "1/2026",
-      "km": 1000,
-      "country": "AT",
-      "town": "Seitenstetten",
-      "plate": "AM",
-      "seller": "Private seller",
-      "sellerType": "private",
-      "distanceKm": 230,
-      "hw4": "juniper",
-      "autopilot": null,
-      "photo": null,
-      "swPhoto": null,
-      "notes": [
-        "Ad has no photos",
-        "Exactly at your price cap"
-      ],
-      "firstSeen": null,
-      "photoNote": "No photos in this ad",
-      "countryName": "Austria",
-      "fees": 400,
-      "transport": 300,
-      "newForTax": true,
-      "vat": 12650,
-      "vatWorst": null,
-      "vatBest": 1375,
-      "vatNote": "Counts as a new vehicle for tax (under 6 000 km). Worst case shown: 23 % Slovak VAT on the full asking price. A private seller may reclaim the local VAT after selling abroad; if they take it off the price, the extra cost falls to about 1 375 €. Agree this with the seller before buying.",
-      "total": 68350,
-      "totalWorst": null,
-      "totalBest": 57075,
-      "overCap": 0,
-      "hw4Label": "HW4 (every Juniper has it)",
-      "hw4Tone": "good",
-      "apLabel": "FSD not mentioned",
-      "apTone": "plain",
-      "modelLabel": "Juniper",
-      "sellerLabel": "Private seller",
-      "isNew": false,
-      "removedReason": null
+      "id": "laakirchen-3-2026",
+      "from": 55000
     }
-  ]
+  ],
+  "sold": []
 }
