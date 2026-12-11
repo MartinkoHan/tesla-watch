@@ -1,12 +1,107 @@
 {
-  "date": "2026-12-10",
-  "since": "2026-12-09",
-  "new": [],
+  "date": "2026-12-11",
+  "since": "2026-12-10",
+  "new": [
+    "seitenstetten-12-2024"
+  ],
   "price": [
     {
-      "id": "laakirchen-3-2026",
-      "from": 55000
+      "id": "bratislava-3-2025",
+      "from": 51900
     }
   ],
-  "sold": []
+  "sold": [
+    {
+      "id": "graz-8-2024",
+      "url": "https://www.autoscout24.de/angebote/6b666b1e-51cd-465e-9d89-b1bef5d44413",
+      "source": "autoscout24",
+      "title": "Model Y Long Range AWD 79 kWh",
+      "version": "Long Range",
+      "juniper": false,
+      "price": 39990,
+      "firstReg": "8/2024",
+      "km": 40000,
+      "country": "AT",
+      "town": "Graz",
+      "plate": "G",
+      "seller": "Private seller",
+      "sellerType": "private",
+      "distanceKm": 200,
+      "hw4": "unconfirmed",
+      "autopilot": null,
+      "photo": "https://prod.pictures.autoscout24.net/listing-images/6b666b1e-51cd-465e-9d89-b1bef5d44413_6c7f3128-3b9a-4b70-bb1f-b4b7e71b980e.jpg/720x540.webp",
+      "swPhoto": null,
+      "notes": [
+        "Registered 8/2024, the month Berlin switched to HW4: ask for a photo of Controls › Software",
+        "Listing says 40 000 km, ad text says 29 000 km"
+      ],
+      "firstSeen": null,
+      "countryName": "Austria",
+      "fees": 400,
+      "transport": 300,
+      "newForTax": false,
+      "vat": 0,
+      "vatWorst": null,
+      "vatBest": null,
+      "vatNote": null,
+      "total": 40690,
+      "totalWorst": null,
+      "totalBest": null,
+      "overCap": 0,
+      "hw4Label": "HW4 not confirmed",
+      "hw4Tone": "warn",
+      "apLabel": "FSD not mentioned",
+      "apTone": "plain",
+      "modelLabel": "2024 model, before Juniper",
+      "sellerLabel": "Private seller",
+      "isNew": false,
+      "removedReason": null
+    },
+    {
+      "id": "klagenfurt-9-2024",
+      "url": "https://www.autoscout24.de/angebote/16bfa893-2bb1-4377-a893-b3c8087f7c7f",
+      "source": "autoscout24",
+      "title": "Model Y Long Range Dual AWD",
+      "version": "Long Range",
+      "juniper": false,
+      "price": 41999,
+      "firstReg": "9/2024",
+      "km": 30777,
+      "country": "AT",
+      "town": "Klagenfurt",
+      "plate": "KL",
+      "seller": "Schmidt Premium Cars GmbH (dealer)",
+      "sellerType": "dealer",
+      "distanceKm": 430,
+      "hw4": "unconfirmed",
+      "autopilot": null,
+      "photo": "https://prod.pictures.autoscout24.net/listing-images/16bfa893-2bb1-4377-a893-b3c8087f7c7f_17426502-e230-4e36-a18a-d396428449ad.jpg/720x540.webp",
+      "swPhoto": null,
+      "notes": [
+        "The ad says nothing about HW4 and its screen photo is not a Software page; ask for a photo of Controls > Software",
+        "The ad text says pearl white but the photos show a silver-grey car; no damage visible"
+      ],
+      "firstSeen": "2026-12-04",
+      "countryName": "Austria",
+      "fees": 400,
+      "transport": 350,
+      "newForTax": false,
+      "vat": 0,
+      "vatWorst": null,
+      "vatBest": null,
+      "vatNote": null,
+      "total": 42749,
+      "totalWorst": null,
+      "totalBest": null,
+      "overCap": 0,
+      "hw4Label": "HW4 not confirmed",
+      "hw4Tone": "warn",
+      "apLabel": "FSD not mentioned",
+      "apTone": "plain",
+      "modelLabel": "2024 model, before Juniper",
+      "sellerLabel": "Dealer",
+      "isNew": false,
+      "removedReason": null
+    }
+  ]
 }

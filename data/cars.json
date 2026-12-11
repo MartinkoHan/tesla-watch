@@ -1,32 +1,6 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "cars": [
-    {
-      "id": "graz-8-2024",
-      "url": "https://www.autoscout24.de/angebote/6b666b1e-51cd-465e-9d89-b1bef5d44413",
-      "source": "autoscout24",
-      "title": "Model Y Long Range AWD 79 kWh",
-      "version": "Long Range",
-      "juniper": false,
-      "price": 39990,
-      "firstReg": "8/2024",
-      "km": 40000,
-      "country": "AT",
-      "town": "Graz",
-      "plate": "G",
-      "seller": "Private seller",
-      "sellerType": "private",
-      "distanceKm": 200,
-      "hw4": "unconfirmed",
-      "autopilot": null,
-      "photo": "https://prod.pictures.autoscout24.net/listing-images/6b666b1e-51cd-465e-9d89-b1bef5d44413_6c7f3128-3b9a-4b70-bb1f-b4b7e71b980e.jpg/720x540.webp",
-      "swPhoto": null,
-      "notes": [
-        "Registered 8/2024, the month Berlin switched to HW4: ask for a photo of Controls › Software",
-        "Listing says 40 000 km, ad text says 29 000 km"
-      ],
-      "firstSeen": null
-    },
     {
       "id": "chemnitz-8-2024",
       "url": "https://www.autoscout24.de/angebote/c0a08a58-bb64-4e68-afc4-9581a5170f20",
@@ -249,32 +223,6 @@
       "firstSeen": "2026-12-02"
     },
     {
-      "id": "klagenfurt-9-2024",
-      "url": "https://www.autoscout24.de/angebote/16bfa893-2bb1-4377-a893-b3c8087f7c7f",
-      "source": "autoscout24",
-      "title": "Model Y Long Range Dual AWD",
-      "version": "Long Range",
-      "juniper": false,
-      "price": 41999,
-      "firstReg": "9/2024",
-      "km": 30777,
-      "country": "AT",
-      "town": "Klagenfurt",
-      "plate": "KL",
-      "seller": "Schmidt Premium Cars GmbH (dealer)",
-      "sellerType": "dealer",
-      "distanceKm": 430,
-      "hw4": "unconfirmed",
-      "autopilot": null,
-      "photo": "https://prod.pictures.autoscout24.net/listing-images/16bfa893-2bb1-4377-a893-b3c8087f7c7f_17426502-e230-4e36-a18a-d396428449ad.jpg/720x540.webp",
-      "swPhoto": null,
-      "notes": [
-        "The ad says nothing about HW4 and its screen photo is not a Software page; ask for a photo of Controls > Software",
-        "The ad text says pearl white but the photos show a silver-grey car; no damage visible"
-      ],
-      "firstSeen": "2026-12-04"
-    },
-    {
       "id": "kosice-7-2025",
       "url": "https://www.autobazar.eu/en/detail/tesla-model-y-75kwh-long-range-awd-258kw351hp-a/Ae2y4fQPFDR/",
       "source": "autobazar.eu",
@@ -362,7 +310,7 @@
       "title": "Model Y Launch Series AWD",
       "version": "Long Range",
       "juniper": true,
-      "price": 51900,
+      "price": 52900,
       "firstReg": "3/2025",
       "km": 21000,
       "country": "SK",
@@ -378,12 +326,12 @@
       "notes": [
         "Launch series, first owner, imported, garaged, towbar and new winter wheels; ad says price is negotiable",
         "Ad no longer says Performance: it now says Launch series duomotor AWD, 513 hp, which matches Long Range AWD; VIN XP7YGCEK1SB609482",
-        "Ad says VAT can be deducted, so it may be a company sale; price was 57 900 € on 4 Dec, 55 900 € on 5 Dec"
+        "Ad says VAT can be deducted, so it may be a company sale; price was 57 900 € on 4 Dec, 51 900 € on 8 Dec, now back up to 52 900 €"
       ],
       "firstSeen": "2026-12-06",
       "priceWas": {
-        "price": 55900,
-        "until": "2026-12-07"
+        "price": 51900,
+        "until": "2026-12-10"
       }
     },
     {
@@ -443,17 +391,45 @@
         "Price is negotiable; the power field says 179 kW, so check that it really is the AWD"
       ],
       "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "seitenstetten-12-2024",
+      "url": "https://www.autoscout24.de/angebote/6bb336f1-233e-4e55-902f-b12f0d8828cc",
+      "source": "autoscout24",
+      "title": "Model Y Long Range AWD",
+      "version": "Long Range",
+      "juniper": false,
+      "price": 40900,
+      "firstReg": "12/2024",
+      "km": 52700,
+      "country": "AT",
+      "town": "Seitenstetten",
+      "plate": "AM",
+      "seller": "Auto Grossbichler (dealer)",
+      "sellerType": "dealer",
+      "distanceKm": 230,
+      "hw4": "likely",
+      "autopilot": "enhanced",
+      "photo": "https://prod.pictures.autoscout24.net/listing-images/6bb336f1-233e-4e55-902f-b12f0d8828cc_ef21a143-3b62-4126-ae05-27dc6cd5f775.jpg/720x540.webp",
+      "swPhoto": null,
+      "notes": [
+        "Photos show solid black with a black leather interior and panoramic roof; the ad text says pearl white",
+        "Tesla warranty to 12/2028, battery and drive unit to 12/2032; battery test result is left blank in the ad",
+        "Dealer offers financing and leasing, ad says VAT can be shown"
+      ],
+      "firstSeen": "2026-12-11"
     }
   ],
   "leftOut": [
-    "Four US imports on Bazoš.cz: three 2024 Long Range AWD / Performance cars sold as imported from the USA (600 000–689 000 Kč, one with Ukrainian plates), and a 2025 Performance from the USA at 899 000 Kč with a replaced front bumper",
+    "Three US imports on Bazoš.cz: two 2024 Long Range AWD cars (600 000 and 650 000 Kč) and a 2025 Performance at 899 000 Kč",
     "A 2025 Model Y AWD in Praha 5 on Bazoš.cz (930 000 Kč, about 37 980 €, 20 000 km), reposted under new names, has generic text, no VIN, trim or registration month and a price far below similar cars; left out as suspicious",
     "A crashed 3/2025 Model Y (220 kW, 11 343 km) on Bazoš.cz and Bazoš.sk, sold with damage as shown in the photos"
   ],
   "alsoChecked": [
     "DriveTesla.sk: no Juniper or AWD 2024+ car (only 2022–2023 cars and one RWD 2024 car)",
     "AAA Auto SK and CZ: the AWD cars have VINs from before the HW4 switch, and the rest are RWD",
-    "Autobazar.eu: 2024 AWD cars are from before 8/2024, over 70 000 km or already listed; a 2026 Long Range AWD in Galanta (57 940 €) is over the 57 000 € limit",
+    "Autobazar.eu: 2024 AWD cars are from before 8/2024, over 70 000 km or already listed; 2026 Long Range AWD cars in Galanta and elsewhere are over the 57 000 € limit",
+    "Bazoš.sk: the Galanta 6/2025 Long Range AWD (56 890 €, 24 627 km, EV Store) is still online but the ad says it is reserved; not listed",
     "Autobazar.eu: a 2024 Performance AWD from a dealer near Trenčín (42 500 €, 45 000 km) has no VIN or registration month, and the ad only says \"HW4 software\"; not listed",
     "Bazoš.sk: only RWD cars, cars from before 8/2024 or over 70 000 km, and HW3 cars",
     "Bazoš.cz: a new 2024 Performance AWD in Znojmo (955 000 Kč, about 39 140 €, 61 500 km, Berlin-built, ad says HW4) gives no registration month; not listed, worth a look",
@@ -461,11 +437,11 @@
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 14,
-    "sources": 9,
-    "listingsOpened": 1,
-    "tokensLowK": 35,
-    "tokensHighK": 60
+    "toolCalls": 28,
+    "sources": 10,
+    "listingsOpened": 9,
+    "tokensLowK": 60,
+    "tokensHighK": 95
   },
   "removed": []
 }
