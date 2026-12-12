@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "cars": [
     {
       "id": "chemnitz-8-2024",
@@ -426,7 +426,7 @@
     "A crashed 3/2025 Model Y (220 kW, 11 343 km) on Bazoš.cz and Bazoš.sk, sold with damage as shown in the photos"
   ],
   "alsoChecked": [
-    "DriveTesla.sk: no Juniper or AWD 2024+ car (only 2022–2023 cars and one RWD 2024 car)",
+    "DriveTesla.sk: a new 2025 Juniper AWD (Luna, 57 900 €) is over the 57 000 € limit; the other cars are 2022–2023 or RWD 2024",
     "AAA Auto SK and CZ: the AWD cars have VINs from before the HW4 switch, and the rest are RWD",
     "Autobazar.eu: 2024 AWD cars are from before 8/2024, over 70 000 km or already listed; 2026 Long Range AWD cars in Galanta and elsewhere are over the 57 000 € limit",
     "Bazoš.sk: the Galanta 6/2025 Long Range AWD (56 890 €, 24 627 km, EV Store) is still online but the ad says it is reserved; not listed",
@@ -437,11 +437,11 @@
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 28,
+    "toolCalls": 12,
     "sources": 10,
-    "listingsOpened": 9,
-    "tokensLowK": 60,
-    "tokensHighK": 95
+    "listingsOpened": 2,
+    "tokensLowK": 30,
+    "tokensHighK": 50
   },
   "removed": []
 }
