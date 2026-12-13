@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "cars": [
     {
       "id": "chemnitz-8-2024",
@@ -341,7 +341,7 @@
       "title": "Model Y Long Range AWD",
       "version": "Long Range",
       "juniper": true,
-      "price": 53000,
+      "price": 53999,
       "firstReg": "3/2026",
       "km": 14100,
       "country": "AT",
@@ -361,8 +361,8 @@
       ],
       "firstSeen": "2026-12-09",
       "priceWas": {
-        "price": 55000,
-        "until": "2026-12-09"
+        "price": 53000,
+        "until": "2026-12-12"
       }
     },
     {
