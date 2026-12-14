@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "cars": [
     {
       "id": "chemnitz-8-2024",
@@ -366,33 +366,6 @@
       }
     },
     {
-      "id": "norderstedt-9-2025",
-      "url": "https://www.autoscout24.de/angebote/6f810c65-ffa4-4e4b-b271-db0c891899b4",
-      "source": "autoscout24",
-      "title": "Model Y Long Range AWD",
-      "version": "Long Range",
-      "juniper": true,
-      "price": 48900,
-      "firstReg": "9/2025",
-      "km": 14223,
-      "country": "DE",
-      "town": "Norderstedt",
-      "plate": "SE",
-      "seller": "Private seller",
-      "sellerType": "private",
-      "distanceKm": 1060,
-      "hw4": "juniper",
-      "autopilot": null,
-      "photo": "https://prod.pictures.autoscout24.net/listing-images/6f810c65-ffa4-4e4b-b271-db0c891899b4_38179f9d-b51d-40a1-84d5-a29f4138acd8.jpg/720x540.webp",
-      "swPhoto": null,
-      "notes": [
-        "White with black interior, five seats, inspection valid to 9/2028; ad says no accident",
-        "Sold privately on behalf of the owner; handover only after the financing bank agrees",
-        "Price is negotiable; the power field says 179 kW, so check that it really is the AWD"
-      ],
-      "firstSeen": "2026-12-09"
-    },
-    {
       "id": "seitenstetten-12-2024",
       "url": "https://www.autoscout24.de/angebote/6bb336f1-233e-4e55-902f-b12f0d8828cc",
       "source": "autoscout24",
@@ -437,9 +410,9 @@
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 12,
+    "toolCalls": 14,
     "sources": 10,
-    "listingsOpened": 2,
+    "listingsOpened": 3,
     "tokensLowK": 30,
     "tokensHighK": 50
   },

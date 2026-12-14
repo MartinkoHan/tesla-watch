@@ -1,12 +1,55 @@
 {
-  "date": "2026-12-13",
-  "since": "2026-12-12",
+  "date": "2026-12-14",
+  "since": "2026-12-13",
   "new": [],
-  "price": [
+  "price": [],
+  "sold": [
     {
-      "id": "laakirchen-3-2026",
-      "from": 53000
+      "id": "norderstedt-9-2025",
+      "url": "https://www.autoscout24.de/angebote/6f810c65-ffa4-4e4b-b271-db0c891899b4",
+      "source": "autoscout24",
+      "title": "Model Y Long Range AWD",
+      "version": "Long Range",
+      "juniper": true,
+      "price": 48900,
+      "firstReg": "9/2025",
+      "km": 14223,
+      "country": "DE",
+      "town": "Norderstedt",
+      "plate": "SE",
+      "seller": "Private seller",
+      "sellerType": "private",
+      "distanceKm": 1060,
+      "hw4": "juniper",
+      "autopilot": null,
+      "photo": "https://prod.pictures.autoscout24.net/listing-images/6f810c65-ffa4-4e4b-b271-db0c891899b4_38179f9d-b51d-40a1-84d5-a29f4138acd8.jpg/720x540.webp",
+      "swPhoto": null,
+      "notes": [
+        "White with black interior, five seats, inspection valid to 9/2028; ad says no accident",
+        "Sold privately on behalf of the owner; handover only after the financing bank agrees",
+        "Price is negotiable; the power field says 179 kW, so check that it really is the AWD"
+      ],
+      "firstSeen": "2026-12-09",
+      "countryName": "Germany",
+      "fees": 400,
+      "transport": 850,
+      "newForTax": false,
+      "vat": 0,
+      "vatWorst": null,
+      "vatBest": null,
+      "vatNote": null,
+      "total": 50150,
+      "totalWorst": null,
+      "totalBest": null,
+      "overCap": 0,
+      "hw4Label": "HW4 (every Juniper has it)",
+      "hw4Tone": "good",
+      "apLabel": "FSD not mentioned",
+      "apTone": "plain",
+      "modelLabel": "Juniper",
+      "sellerLabel": "Private seller",
+      "isNew": false,
+      "removedReason": null
     }
-  ],
-  "sold": []
+  ]
 }
