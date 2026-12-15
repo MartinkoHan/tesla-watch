@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "cars": [
     {
       "id": "chemnitz-8-2024",
@@ -117,7 +117,7 @@
       "title": "Model Y Long Range AWD 75 kWh",
       "version": "Long Range",
       "juniper": true,
-      "price": 54000,
+      "price": 54900,
       "firstReg": "6/2026",
       "km": 650,
       "country": "AT",
@@ -137,8 +137,8 @@
       "firstSeen": null,
       "vatInvoice": true,
       "priceWas": {
-        "price": 54900,
-        "until": "2026-12-04"
+        "price": 54000,
+        "until": "2026-12-14"
       }
     },
     {
@@ -310,9 +310,9 @@
       "title": "Model Y Launch Series AWD",
       "version": "Long Range",
       "juniper": true,
-      "price": 52900,
+      "price": 49900,
       "firstReg": "3/2025",
-      "km": 21000,
+      "km": 22000,
       "country": "SK",
       "town": "Bratislava",
       "plate": "BA",
@@ -326,12 +326,12 @@
       "notes": [
         "Launch series, first owner, imported, garaged, towbar and new winter wheels; ad says price is negotiable",
         "Ad no longer says Performance: it now says Launch series duomotor AWD, 513 hp, which matches Long Range AWD; VIN XP7YGCEK1SB609482",
-        "Ad says VAT can be deducted, so it may be a company sale; price was 57 900 € on 4 Dec, 51 900 € on 8 Dec, now back up to 52 900 €"
+        "Ad says VAT can be deducted, so it may be a company sale; price was 57 900 € on 4 Dec, 51 900 € on 8 Dec, 52 900 € on 11 Dec, now 49 900 €"
       ],
       "firstSeen": "2026-12-06",
       "priceWas": {
-        "price": 51900,
-        "until": "2026-12-10"
+        "price": 52900,
+        "until": "2026-12-14"
       }
     },
     {
