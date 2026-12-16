@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "cars": [
     {
       "id": "chemnitz-8-2024",
@@ -366,35 +366,35 @@
       }
     },
     {
-      "id": "seitenstetten-12-2024",
-      "url": "https://www.autoscout24.de/angebote/6bb336f1-233e-4e55-902f-b12f0d8828cc",
+      "id": "leonberg-3-2026",
+      "url": "https://www.autoscout24.de/angebote/ea8c1a7b-0298-4b02-801c-c62ea6776fac",
       "source": "autoscout24",
-      "title": "Model Y Long Range AWD",
+      "title": "Model Y Long Range Dual Motor AWD",
       "version": "Long Range",
-      "juniper": false,
-      "price": 40900,
-      "firstReg": "12/2024",
-      "km": 52700,
-      "country": "AT",
-      "town": "Seitenstetten",
-      "plate": "AM",
-      "seller": "Auto Grossbichler (dealer)",
+      "juniper": true,
+      "price": 46900,
+      "firstReg": "3/2026",
+      "km": 25000,
+      "country": "DE",
+      "town": "Leonberg",
+      "plate": "BB",
+      "seller": "YA Motorwelt Asenov (dealer)",
       "sellerType": "dealer",
-      "distanceKm": 230,
-      "hw4": "likely",
-      "autopilot": "enhanced",
-      "photo": "https://prod.pictures.autoscout24.net/listing-images/6bb336f1-233e-4e55-902f-b12f0d8828cc_ef21a143-3b62-4126-ae05-27dc6cd5f775.jpg/720x540.webp",
+      "distanceKm": 780,
+      "hw4": "juniper",
+      "autopilot": null,
+      "photo": "https://prod.pictures.autoscout24.net/listing-images/ea8c1a7b-0298-4b02-801c-c62ea6776fac_daea6f63-9786-43b5-a0b9-f29714f9f17f.jpg/720x540.webp",
       "swPhoto": null,
       "notes": [
-        "Photos show solid black with a black leather interior and panoramic roof; the ad text says pearl white",
-        "Tesla warranty to 12/2028, battery and drive unit to 12/2032; battery test result is left blank in the ad",
-        "Dealer offers financing and leasing, ad says VAT can be shown"
+        "Grey with white interior, panoramic roof, ventilated seats; the ad gives no accident, service or warranty information",
+        "Price is about 5 000 € below similar Junipers and the ad has only 6 photos: ask for the VIN and history before travelling"
       ],
-      "firstSeen": "2026-12-11"
+      "firstSeen": "2026-12-16"
     }
   ],
   "leftOut": [
     "Three US imports on Bazoš.cz: two 2024 Long Range AWD cars (600 000 and 650 000 Kč) and a 2025 Performance at 899 000 Kč",
+    "A Model Y Long Range AWD in Frankfurt (47 000 €, 4/2026, 336 km, private seller): the photos show a California street and an old-design car, so it looks like a US import or a fake ad",
     "A 2025 Model Y AWD in Praha 5 on Bazoš.cz (930 000 Kč, about 37 980 €, 20 000 km), reposted under new names, has generic text, no VIN, trim or registration month and a price far below similar cars; left out as suspicious",
     "A crashed 3/2025 Model Y (220 kW, 11 343 km) on Bazoš.cz and Bazoš.sk, sold with damage as shown in the photos"
   ],
@@ -410,11 +410,11 @@
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 14,
+    "toolCalls": 22,
     "sources": 10,
-    "listingsOpened": 3,
-    "tokensLowK": 30,
-    "tokensHighK": 50
+    "listingsOpened": 6,
+    "tokensLowK": 50,
+    "tokensHighK": 80
   },
   "removed": []
 }
