@@ -1,57 +1,7 @@
 {
-  "date": "2026-12-16",
-  "since": "2026-12-15",
-  "new": [
-    "leonberg-3-2026"
-  ],
+  "date": "2026-12-17",
+  "since": "2026-12-16",
+  "new": [],
   "price": [],
-  "sold": [
-    {
-      "id": "seitenstetten-12-2024",
-      "url": "https://www.autoscout24.de/angebote/6bb336f1-233e-4e55-902f-b12f0d8828cc",
-      "source": "autoscout24",
-      "title": "Model Y Long Range AWD",
-      "version": "Long Range",
-      "juniper": false,
-      "price": 40900,
-      "firstReg": "12/2024",
-      "km": 52700,
-      "country": "AT",
-      "town": "Seitenstetten",
-      "plate": "AM",
-      "seller": "Auto Grossbichler (dealer)",
-      "sellerType": "dealer",
-      "distanceKm": 230,
-      "hw4": "likely",
-      "autopilot": "enhanced",
-      "photo": "https://prod.pictures.autoscout24.net/listing-images/6bb336f1-233e-4e55-902f-b12f0d8828cc_ef21a143-3b62-4126-ae05-27dc6cd5f775.jpg/720x540.webp",
-      "swPhoto": null,
-      "notes": [
-        "Photos show solid black with a black leather interior and panoramic roof; the ad text says pearl white",
-        "Tesla warranty to 12/2028, battery and drive unit to 12/2032; battery test result is left blank in the ad",
-        "Dealer offers financing and leasing, ad says VAT can be shown"
-      ],
-      "firstSeen": "2026-12-11",
-      "countryName": "Austria",
-      "fees": 400,
-      "transport": 300,
-      "newForTax": false,
-      "vat": 0,
-      "vatWorst": null,
-      "vatBest": null,
-      "vatNote": null,
-      "total": 41600,
-      "totalWorst": null,
-      "totalBest": null,
-      "overCap": 0,
-      "hw4Label": "HW4 likely",
-      "hw4Tone": "good",
-      "apLabel": "Enhanced Autopilot",
-      "apTone": "good",
-      "modelLabel": "2024 model, before Juniper",
-      "sellerLabel": "Dealer",
-      "isNew": false,
-      "removedReason": null
-    }
-  ]
+  "sold": []
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "cars": [
     {
       "id": "chemnitz-8-2024",
@@ -410,11 +410,11 @@
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 22,
+    "toolCalls": 12,
     "sources": 10,
-    "listingsOpened": 6,
-    "tokensLowK": 50,
-    "tokensHighK": 80
+    "listingsOpened": 1,
+    "tokensLowK": 30,
+    "tokensHighK": 50
   },
   "removed": []
 }
