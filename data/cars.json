@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "cars": [
     {
       "id": "chemnitz-8-2024",
@@ -310,7 +310,7 @@
       "title": "Model Y Launch Series AWD",
       "version": "Long Range",
       "juniper": true,
-      "price": 49900,
+      "price": 52900,
       "firstReg": "3/2025",
       "km": 22000,
       "country": "SK",
@@ -326,12 +326,12 @@
       "notes": [
         "Launch series, first owner, imported, garaged, towbar and new winter wheels; ad says price is negotiable",
         "Ad no longer says Performance: it now says Launch series duomotor AWD, 513 hp, which matches Long Range AWD; VIN XP7YGCEK1SB609482",
-        "Ad says VAT can be deducted, so it may be a company sale; price was 57 900 € on 4 Dec, 51 900 € on 8 Dec, 52 900 € on 11 Dec, now 49 900 €"
+        "Ad says VAT can be deducted (maybe a company sale); price history: 57 900 €, 51 900 €, 52 900 €, 49 900 € on 15 Dec, now 52 900 €"
       ],
       "firstSeen": "2026-12-06",
       "priceWas": {
-        "price": 52900,
-        "until": "2026-12-14"
+        "price": 49900,
+        "until": "2026-12-18"
       }
     },
     {
@@ -392,38 +392,94 @@
       "firstSeen": "2026-12-16"
     },
     {
-      "id": "dorfmark-4-2025",
-      "url": "https://www.autoscout24.de/angebote/15a0db3f-269a-48b9-bb55-455a7daee503",
+      "id": "hanau-12-2024",
+      "url": "https://www.autoscout24.de/angebote/f2546383-7425-4c1b-8bca-b2d86c8586ff",
       "source": "autoscout24",
-      "title": "Model Y Long Range Dual Motor AWD",
+      "title": "Model Y Long Range AWD",
       "version": "Long Range",
-      "juniper": true,
-      "price": 39980,
-      "firstReg": "4/2025",
-      "km": 48828,
+      "juniper": false,
+      "price": 45000,
+      "firstReg": "12/2024",
+      "km": 22226,
       "country": "DE",
-      "town": "Dorfmark",
-      "plate": "HK",
-      "seller": "ALD AutoLeasing D GmbH (Ayvens, dealer)",
+      "town": "Hanau",
+      "plate": "HU",
+      "seller": "Tesla Delivery & Used Car Center Hanau (dealer)",
       "sellerType": "dealer",
-      "distanceKm": 1100,
-      "hw4": "juniper",
-      "autopilot": "basic",
-      "photo": "https://prod.pictures.autoscout24.net/listing-images/15a0db3f-269a-48b9-bb55-455a7daee503_a734c5a4-e06b-4439-9aa3-8c898cea2e68.jpg/720x540.webp",
+      "distanceKm": 790,
+      "hw4": "confirmed",
+      "autopilot": null,
+      "photo": "https://prod.pictures.autoscout24.net/listing-images/f2546383-7425-4c1b-8bca-b2d86c8586ff_8229e628-e70e-4b38-a7a5-e6b2cb15d52a.jpg/720x540.webp",
       "swPhoto": null,
       "notes": [
-        "Former lease car sold by Ayvens: first owner, valid inspection and warranty, tow bar, panoramic roof, 360° camera",
-        "Photos show a grey car on black wheels with no damage; the ad text also says pearl white, so ask which colour it really is",
-        "Price is about 10 000 € below other Junipers; the km are higher than most"
+        "Pearl white with black interior, old design (not Juniper), 19-inch wheels, tow package; Tesla-certified used car",
+        "VIN XP7YGCEK3SB574315 is from the HW4 production range; the 19 photos show no damage",
+        "No Software screen photo in the ad"
       ],
-      "firstSeen": "2026-12-18"
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "wien-1-2025",
+      "url": "https://www.autoscout24.de/angebote/136912ed-2d75-4456-aa9d-7339f5d858be",
+      "source": "autoscout24",
+      "title": "Model Y Long Range AWD",
+      "version": "Long Range",
+      "juniper": false,
+      "price": 38890,
+      "firstReg": "1/2025",
+      "km": 49990,
+      "country": "AT",
+      "town": "Wien",
+      "plate": "W",
+      "seller": "Car Store CTN GmbH (dealer)",
+      "sellerType": "dealer",
+      "distanceKm": 80,
+      "hw4": "likely",
+      "autopilot": null,
+      "photo": null,
+      "photoNote": "The only photo is a placeholder saying the car is being prepared and pictures will follow",
+      "swPhoto": null,
+      "notes": [
+        "Pearl white special paint, old design (not Juniper); registered 1/2025, so most likely HW4, but no VIN or screen photo yet",
+        "Price is well below similar cars and there are no real photos yet: ask for the VIN, photos and history first",
+        "Dealer ad mentions deductible VAT; the ad text says Autopilot generation 1.0, which looks like a template error"
+      ],
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "bratislava-10-2026",
+      "url": "https://www.autobazar.eu/en/detail/tesla-model-y-2026/AeEEriz_qKb/",
+      "source": "autobazar.eu",
+      "title": "Model Y Premium Long Range 4x4",
+      "version": "Long Range",
+      "juniper": true,
+      "price": 55990,
+      "firstReg": "10/2026",
+      "km": 7900,
+      "country": "SK",
+      "town": "Bratislava",
+      "plate": "BA",
+      "seller": "Private seller",
+      "sellerType": "private",
+      "distanceKm": 0,
+      "hw4": "juniper",
+      "autopilot": null,
+      "photo": "https://img.autobazar.eu/foto/MTIwMHg5MDAvZmlsdGVyczpxdWFsaXR5KDg1KTpmb3JtYXQoanBnKS9hZXU=/QhU5kdxl4_fss?st=MtYz9jlmWEcBPxoPlGSxTSECNPTKQsFKrUGfYdwWZWE&ts=1777809766&e=0",
+      "swPhoto": null,
+      "notes": [
+        "Owner is buying another Tesla; tow bar and new summer tyres stored at a tyre shop are included",
+        "360-degree camera, panoramic roof, matrix lights, ventilated seats, leather; no VIN shown",
+        "Price is above the 55 000 € limit but within the 57 000 € Slovak tolerance"
+      ],
+      "firstSeen": "2026-12-19"
     }
   ],
   "leftOut": [
     "Three US imports on Bazoš.cz: two 2024 Long Range AWD cars (600 000 and 650 000 Kč) and a 2025 Performance at 899 000 Kč",
     "A Model Y Long Range AWD in Frankfurt (47 000 €, 4/2026, 336 km, private seller): the photos show a California street and an old-design car, so it looks like a US import or a fake ad",
     "A 2025 Model Y AWD in Praha 5 on Bazoš.cz (930 000 Kč, about 37 980 €, 20 000 km), reposted under new names, has generic text, no VIN, trim or registration month and a price far below similar cars; left out as suspicious",
-    "A crashed 3/2025 Model Y (220 kW, 11 343 km) on Bazoš.cz and Bazoš.sk, sold with damage as shown in the photos"
+    "A crashed 3/2025 Model Y (220 kW, 11 343 km) on Bazoš.cz and Bazoš.sk, sold with damage as shown in the photos",
+    "A 2025 Performance AWD on Autobazar.eu at 13 600 € with 60 000 km and a VIN but only the text \"motor + battery OK\": looks like a damaged or parts car at a nonsense price"
   ],
   "alsoChecked": [
     "DriveTesla.sk: a new 2025 Juniper AWD (Luna, 57 900 €) is over the 57 000 € limit; the other cars are 2022–2023 or RWD 2024",
@@ -437,11 +493,11 @@
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 16,
+    "toolCalls": 28,
     "sources": 10,
-    "listingsOpened": 2,
-    "tokensLowK": 40,
-    "tokensHighK": 65
+    "listingsOpened": 9,
+    "tokensLowK": 60,
+    "tokensHighK": 95
   },
   "removed": []
 }
