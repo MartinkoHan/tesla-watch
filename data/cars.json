@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "cars": [
     {
       "id": "chemnitz-8-2024",
@@ -29,14 +29,14 @@
     },
     {
       "id": "osnabruck-12-2024",
-      "url": "https://www.autoscout24.de/angebote/90c2ca90-f921-4fc2-9830-8568eabc1f6e",
+      "url": "https://www.autoscout24.de/angebote/4e8eaf97-897f-4295-ad81-34f2aa23a64d",
       "source": "autoscout24",
       "title": "Model Y Performance Dual Motor AWD",
       "version": "Performance",
       "juniper": false,
-      "price": 48000,
+      "price": 46500,
       "firstReg": "12/2024",
-      "km": 2400,
+      "km": 2500,
       "country": "DE",
       "town": "Osnabrück",
       "plate": "OS",
@@ -45,14 +45,18 @@
       "distanceKm": 1150,
       "hw4": "confirmed",
       "autopilot": "basic",
-      "photo": "https://prod.pictures.autoscout24.net/listing-images/90c2ca90-f921-4fc2-9830-8568eabc1f6e_b663af00-e4a4-4de3-93e5-68e03ee84567.jpg/720x540.webp",
-      "swPhoto": "https://prod.pictures.autoscout24.net/listing-images/90c2ca90-f921-4fc2-9830-8568eabc1f6e_1be9d5c1-a202-436c-9b5d-9bd0cd662919.jpg/720x540.webp",
+      "photo": "https://prod.pictures.autoscout24.net/listing-images/4e8eaf97-897f-4295-ad81-34f2aa23a64d_530eb2c1-7fd9-4c37-a6e3-867b8c95ee78.jpg/720x540.webp",
+      "swPhoto": "https://prod.pictures.autoscout24.net/listing-images/4e8eaf97-897f-4295-ad81-34f2aa23a64d_bc722048-b8af-4498-ae01-c00fa64eed09.jpg/720x540.webp",
       "notes": [
         "Screen photo shows the AI4 computer",
-        "Almost new: 2 400 km; relisted under a new ad on 8 Nov",
-        "Winter wheels, tow bar, rear screen with Android/CarPlay retrofit"
+        "Almost new: 2 500 km; relisted under a new ad on 20 Dec at 46 500 € (was 48 000 €), earlier relisted on 8 Nov",
+        "Summer tyres on 21-inch wheels, tow bar, carbon-foil trim, rear screen retrofit; the ad says FSD can be booked"
       ],
-      "firstSeen": null
+      "firstSeen": null,
+      "priceWas": {
+        "price": 48000,
+        "until": "2026-12-19"
+      }
     },
     {
       "id": "wiener-neustadt-6-2025",
@@ -392,61 +396,6 @@
       "firstSeen": "2026-12-16"
     },
     {
-      "id": "hanau-12-2024",
-      "url": "https://www.autoscout24.de/angebote/f2546383-7425-4c1b-8bca-b2d86c8586ff",
-      "source": "autoscout24",
-      "title": "Model Y Long Range AWD",
-      "version": "Long Range",
-      "juniper": false,
-      "price": 45000,
-      "firstReg": "12/2024",
-      "km": 22226,
-      "country": "DE",
-      "town": "Hanau",
-      "plate": "HU",
-      "seller": "Tesla Delivery & Used Car Center Hanau (dealer)",
-      "sellerType": "dealer",
-      "distanceKm": 790,
-      "hw4": "confirmed",
-      "autopilot": null,
-      "photo": "https://prod.pictures.autoscout24.net/listing-images/f2546383-7425-4c1b-8bca-b2d86c8586ff_8229e628-e70e-4b38-a7a5-e6b2cb15d52a.jpg/720x540.webp",
-      "swPhoto": null,
-      "notes": [
-        "Pearl white with black interior, old design (not Juniper), 19-inch wheels, tow package; Tesla-certified used car",
-        "VIN XP7YGCEK3SB574315 is from the HW4 production range; the 19 photos show no damage",
-        "No Software screen photo in the ad"
-      ],
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "wien-1-2025",
-      "url": "https://www.autoscout24.de/angebote/136912ed-2d75-4456-aa9d-7339f5d858be",
-      "source": "autoscout24",
-      "title": "Model Y Long Range AWD",
-      "version": "Long Range",
-      "juniper": false,
-      "price": 38890,
-      "firstReg": "1/2025",
-      "km": 49990,
-      "country": "AT",
-      "town": "Wien",
-      "plate": "W",
-      "seller": "Car Store CTN GmbH (dealer)",
-      "sellerType": "dealer",
-      "distanceKm": 80,
-      "hw4": "likely",
-      "autopilot": null,
-      "photo": null,
-      "photoNote": "The only photo is a placeholder saying the car is being prepared and pictures will follow",
-      "swPhoto": null,
-      "notes": [
-        "Pearl white special paint, old design (not Juniper); registered 1/2025, so most likely HW4, but no VIN or screen photo yet",
-        "Price is well below similar cars and there are no real photos yet: ask for the VIN, photos and history first",
-        "Dealer ad mentions deductible VAT; the ad text says Autopilot generation 1.0, which looks like a template error"
-      ],
-      "firstSeen": "2026-12-19"
-    },
-    {
       "id": "bratislava-10-2026",
       "url": "https://www.autobazar.eu/en/detail/tesla-model-y-2026/AeEEriz_qKb/",
       "source": "autobazar.eu",
@@ -479,7 +428,8 @@
     "A Model Y Long Range AWD in Frankfurt (47 000 €, 4/2026, 336 km, private seller): the photos show a California street and an old-design car, so it looks like a US import or a fake ad",
     "A 2025 Model Y AWD in Praha 5 on Bazoš.cz (930 000 Kč, about 37 980 €, 20 000 km), reposted under new names, has generic text, no VIN, trim or registration month and a price far below similar cars; left out as suspicious",
     "A crashed 3/2025 Model Y (220 kW, 11 343 km) on Bazoš.cz and Bazoš.sk, sold with damage as shown in the photos",
-    "A 2025 Performance AWD on Autobazar.eu at 13 600 € with 60 000 km and a VIN but only the text \"motor + battery OK\": looks like a damaged or parts car at a nonsense price"
+    "A 2025 Performance AWD on Autobazar.eu at 13 600 € with 60 000 km and a VIN but only the text \"motor + battery OK\": looks like a damaged or parts car at a nonsense price",
+    "A Model Y Long Range AWD in Praha 10 on Bazoš.cz (689 000 Kč, about 28 100 €, 8/2024, 41 500 km) has a very short ad with no VIN and a price about 10 000 € below similar cars; left out as suspicious"
   ],
   "alsoChecked": [
     "DriveTesla.sk: a new 2025 Juniper AWD (Luna, 57 900 €) is over the 57 000 € limit; the other cars are 2022–2023 or RWD 2024",
@@ -493,11 +443,11 @@
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 28,
+    "toolCalls": 30,
     "sources": 10,
     "listingsOpened": 9,
-    "tokensLowK": 60,
-    "tokensHighK": 95
+    "tokensLowK": 40,
+    "tokensHighK": 70
   },
   "removed": []
 }
