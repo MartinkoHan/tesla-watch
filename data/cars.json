@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "cars": [
     {
       "id": "chemnitz-8-2024",
@@ -369,33 +369,6 @@
       "firstSeen": "2026-12-16"
     },
     {
-      "id": "bratislava-10-2026",
-      "url": "https://www.autobazar.eu/en/detail/tesla-model-y-2026/AeEEriz_qKb/",
-      "source": "autobazar.eu",
-      "title": "Model Y Premium Long Range 4x4",
-      "version": "Long Range",
-      "juniper": true,
-      "price": 55990,
-      "firstReg": "10/2026",
-      "km": 7900,
-      "country": "SK",
-      "town": "Bratislava",
-      "plate": "BA",
-      "seller": "Private seller",
-      "sellerType": "private",
-      "distanceKm": 0,
-      "hw4": "juniper",
-      "autopilot": null,
-      "photo": "https://img.autobazar.eu/foto/MTIwMHg5MDAvZmlsdGVyczpxdWFsaXR5KDg1KTpmb3JtYXQoanBnKS9hZXU=/QhU5kdxl4_fss?st=MtYz9jlmWEcBPxoPlGSxTSECNPTKQsFKrUGfYdwWZWE&ts=1777809766&e=0",
-      "swPhoto": null,
-      "notes": [
-        "Owner is buying another Tesla; tow bar and new summer tyres stored at a tyre shop are included",
-        "360-degree camera, panoramic roof, matrix lights, ventilated seats, leather; no VIN shown",
-        "Price is above the 55 000 € limit but within the 57 000 € Slovak tolerance"
-      ],
-      "firstSeen": "2026-12-19"
-    },
-    {
       "id": "seitenstetten-1-2025",
       "url": "https://www.autoscout24.de/angebote/b0fbb929-e679-46ea-812a-9a620971d78b",
       "source": "autoscout24",
@@ -422,6 +395,33 @@
         "Same dealer as the Seitenstetten car sold on 16 Dec; offers financing and leasing, VAT can be shown"
       ],
       "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "monchengladbach-6-2025",
+      "url": "https://www.autoscout24.de/angebote/373bddc0-0770-492b-9db5-cea5a310db0e",
+      "source": "autoscout24",
+      "title": "Model Y Premium Long Range AWD",
+      "version": "Long Range",
+      "juniper": true,
+      "price": 50550,
+      "firstReg": "6/2025",
+      "km": 41690,
+      "country": "DE",
+      "town": "Mönchengladbach",
+      "plate": "MG",
+      "seller": "Autozentrum Schmitz (dealer)",
+      "sellerType": "dealer",
+      "distanceKm": 1050,
+      "hw4": "juniper",
+      "autopilot": "basic",
+      "photo": "https://prod.pictures.autoscout24.net/listing-images/373bddc0-0770-492b-9db5-cea5a310db0e_71ad02cd-dbb6-4212-bcbb-c408e8064f05.jpg/720x540.webp",
+      "swPhoto": "https://prod.pictures.autoscout24.net/listing-images/373bddc0-0770-492b-9db5-cea5a310db0e_9ba92ecc-41c0-4c49-8c6b-2b70b631093c.jpg/720x540.webp",
+      "notes": [
+        "White Juniper with black leather, panoramic roof, 360-degree camera, matrix LEDs and a removable tow bar; first owner, ad says accident-free",
+        "Software screen photo shows the AI4 computer; manufacturer warranty to 06/2029 or 80 000 km, battery check done as a quick test",
+        "Dealer offers financing, optional extra warranty and winter wheels"
+      ],
+      "firstSeen": "2026-12-23"
     }
   ],
   "leftOut": [
@@ -444,9 +444,9 @@
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 26,
+    "toolCalls": 24,
     "sources": 10,
-    "listingsOpened": 8,
+    "listingsOpened": 6,
     "tokensLowK": 35,
     "tokensHighK": 60
   },
