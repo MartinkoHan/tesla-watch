@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "cars": [
     {
       "id": "chemnitz-8-2024",
@@ -472,6 +472,33 @@
         "The ad does not show which branch has the car; AAA delivers anywhere in Slovakia and gives a lifetime guarantee on origin"
       ],
       "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "filakovo-12-2024",
+      "url": "https://www.autobazar.eu/en/detail/tesla-model-y-lr-awd-hw4/AeSHBk5EBgH/",
+      "source": "autobazar.eu",
+      "title": "Model Y Long Range AWD",
+      "version": "Long Range",
+      "juniper": false,
+      "price": 39870,
+      "firstReg": "12/2024",
+      "km": 45800,
+      "country": "SK",
+      "town": "Fiľakovo",
+      "plate": "LC",
+      "seller": "Private seller",
+      "sellerType": "private",
+      "distanceKm": 0,
+      "hw4": "seller",
+      "autopilot": null,
+      "photo": "https://img.autobazar.eu/foto/MTIwMHg5MDAvZmlsdGVyczpxdWFsaXR5KDg1KTpmb3JtYXQoanBnKS9hZXU=/q1Dl3tK2H_fss?st=tVnm0my8HK2U4w1P1pgs_AxN2NduIffUe1KzPKhumno&ts=1798129062&e=0",
+      "swPhoto": null,
+      "notes": [
+        "Dual motor, old design; the ad says HW4, factory warranty to 2029, battery and drive unit to 2033, and an excellent condition inside and out",
+        "No VIN, colour or equipment list; price is about 11 000 € below the other Slovak cars, so ask for the VIN and a battery test",
+        "Also on Bazoš.sk; the same phone number sits on several other car ads there, so the seller may be a trader"
+      ],
+      "firstSeen": "2026-12-25"
     }
   ],
   "leftOut": [
@@ -495,11 +522,11 @@
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 34,
+    "toolCalls": 26,
     "sources": 11,
-    "listingsOpened": 9,
-    "tokensLowK": 45,
-    "tokensHighK": 75
+    "listingsOpened": 4,
+    "tokensLowK": 35,
+    "tokensHighK": 55
   },
   "removed": []
 }
