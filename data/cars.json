@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "cars": [
     {
       "id": "chemnitz-8-2024",
@@ -144,33 +144,6 @@
         "price": 54000,
         "until": "2026-12-14"
       }
-    },
-    {
-      "id": "nove-zamky-10-2026",
-      "url": "https://www.autobazar.eu/en/detail/tesla-model-y-long-range-dual-motor/Ae35sQnX4Zk/",
-      "source": "autobazar.eu",
-      "title": "Model Y Long Range Dual Motor",
-      "version": "Long Range",
-      "juniper": true,
-      "price": 54990,
-      "firstReg": "10/2026",
-      "km": 10,
-      "country": "SK",
-      "town": "Nové Zámky",
-      "plate": "NZ",
-      "seller": "Kristian (broker)",
-      "sellerType": "dealer",
-      "distanceKm": 0,
-      "hw4": "juniper",
-      "autopilot": null,
-      "photo": "https://img.autobazar.eu/foto/MTIwMHg5MDAvZmlsdGVyczpxdWFsaXR5KDg1KTpmb3JtYXQoanBnKS9hZXU=/Ynjvp0_1Q_fss?st=YItyPJY5GfPejf6E7W77nj9osk30jhlraZBmBIBjaWU&ts=1795974547&e=0",
-      "swPhoto": null,
-      "notes": [
-        "Grey, practically new with 10 km; the seller arranges financing and transport",
-        "Ad says full factory warranty, not crashed, not repainted; no VIN shown",
-        "Marked as reserved on Autobazar on 2 Dec; it may come back if the sale falls through"
-      ],
-      "firstSeen": "2026-11-30"
     },
     {
       "id": "voelkermarkt-9-2024",
@@ -447,33 +420,6 @@
       "firstSeen": "2026-12-24"
     },
     {
-      "id": "aaa-1-2026",
-      "url": "https://www.aaaauto.sk/detail/tesla/model-y/35008725",
-      "source": "aaaauto",
-      "title": "Model Y Long Range AWD",
-      "version": "Long Range",
-      "juniper": true,
-      "price": 49900,
-      "firstReg": "1/2026",
-      "km": 28911,
-      "country": "SK",
-      "town": "Slovakia (AAA Auto)",
-      "plate": "SK",
-      "seller": "AAA Auto (dealer)",
-      "sellerType": "dealer",
-      "distanceKm": 0,
-      "hw4": "juniper",
-      "autopilot": null,
-      "photo": "https://aaaautoeuimg.vshcdn.net/thumb/900619965_1290x968x95.jpg",
-      "swPhoto": null,
-      "notes": [
-        "White, first owner, service book; VIN XP7YGCEK3TB756310; factory warranty to 1/2030 or 80 000 km. Registration month is inferred from the warranty date",
-        "49 100 € if financed through AAA; the ad says VAT can be deducted (40 569 € without VAT)",
-        "The ad does not show which branch has the car; AAA delivers anywhere in Slovakia and gives a lifetime guarantee on origin"
-      ],
-      "firstSeen": "2026-12-24"
-    },
-    {
       "id": "filakovo-12-2024",
       "url": "https://www.autobazar.eu/en/detail/tesla-model-y-lr-awd-hw4/AeSHBk5EBgH/",
       "source": "autobazar.eu",
@@ -499,6 +445,34 @@
         "Also on Bazoš.sk; the same phone number sits on several other car ads there, so the seller may be a trader"
       ],
       "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "berlin-9-2025",
+      "url": "https://www.autoscout24.de/angebote/e743b9a1-cce7-411f-a0ca-6dd047296e2a",
+      "source": "autoscout24",
+      "title": "Model Y Premium Long Range AWD",
+      "version": "Long Range",
+      "juniper": true,
+      "price": 53499,
+      "firstReg": "9/2025",
+      "km": 4227,
+      "country": "DE",
+      "town": "Berlin",
+      "plate": "B",
+      "seller": "Private seller",
+      "sellerType": "private",
+      "distanceKm": 790,
+      "hw4": "juniper",
+      "autopilot": null,
+      "photo": "https://prod.pictures.autoscout24.net/listing-images/e743b9a1-cce7-411f-a0ca-6dd047296e2a_e6f644ec-aac6-408d-a7ae-ac42cb5798d6.jpg/720x540.webp",
+      "swPhoto": null,
+      "notes": [
+        "Ultra Red Juniper, black interior, tow bar, bought from Tesla; seller is leaving for Cape Town",
+        "FSD is a 99 €/month subscription the seller has active; it does not transfer with the car",
+        "Ad says the seller's company bought it, so a 19 % VAT invoice is possible (44 950 € net); warranty to 9/2029, battery and drive to 9/2033"
+      ],
+      "vatInvoice": true,
+      "firstSeen": "2026-12-28"
     }
   ],
   "leftOut": [
@@ -522,11 +496,11 @@
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 12,
+    "toolCalls": 24,
     "sources": 11,
-    "listingsOpened": 4,
-    "tokensLowK": 18,
-    "tokensHighK": 30
+    "listingsOpened": 5,
+    "tokensLowK": 30,
+    "tokensHighK": 50
   },
   "removed": []
 }
