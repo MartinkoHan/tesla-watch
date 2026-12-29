@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "cars": [
     {
       "id": "chemnitz-8-2024",
@@ -453,7 +453,7 @@
       "title": "Model Y Premium Long Range AWD",
       "version": "Long Range",
       "juniper": true,
-      "price": 53499,
+      "price": 52999,
       "firstReg": "9/2025",
       "km": 4227,
       "country": "DE",
@@ -472,7 +472,11 @@
         "Ad says the seller's company bought it, so a 19 % VAT invoice is possible (44 950 € net); warranty to 9/2029, battery and drive to 9/2033"
       ],
       "vatInvoice": true,
-      "firstSeen": "2026-12-28"
+      "firstSeen": "2026-12-28",
+      "priceWas": {
+        "price": 53499,
+        "until": "2026-12-28"
+      }
     }
   ],
   "leftOut": [
@@ -492,15 +496,16 @@
     "Bazoš.sk: only RWD cars, cars from before 8/2024 or over 70 000 km, and HW3 cars",
     "Bazoš.cz: a new 2024 Performance AWD in Znojmo (955 000 Kč, about 39 140 €, 61 500 km, Berlin-built, ad says HW4) gives no registration month; not listed, worth a look",
     "Bazoš.cz: other Model Y ads are accessories, RWD, 2022–2023 cars, cars from before 8/2024 or over 70 000 km",
-    "AutoScout24: a black 5/2026 car in Bergheim (AT, 12 500 km, 41 900 €) does not say which version or drivetrain it is, so it cannot be shown to be AWD"
+    "AutoScout24: a black 5/2026 car in Bergheim (AT, 12 500 km, 41 900 €) does not say which version or drivetrain it is, so it cannot be shown to be AWD",
+    "Bazoš.sk and Bazoš.cz: a Galanta dealer ad for a 2025 Long Range AWD Juniper (47 100 € without VAT, about 57 900 € with 23 % VAT) says the car is still in transit with no mileage given; over the limit and not in stock, so not listed"
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 24,
+    "toolCalls": 16,
     "sources": 11,
     "listingsOpened": 5,
-    "tokensLowK": 30,
-    "tokensHighK": 50
+    "tokensLowK": 20,
+    "tokensHighK": 35
   },
   "removed": []
 }
