@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "cars": [
     {
       "id": "chemnitz-8-2024",
@@ -445,38 +445,6 @@
         "Also on Bazoš.sk; the same phone number sits on several other car ads there, so the seller may be a trader"
       ],
       "firstSeen": "2026-12-25"
-    },
-    {
-      "id": "berlin-9-2025",
-      "url": "https://www.autoscout24.de/angebote/e743b9a1-cce7-411f-a0ca-6dd047296e2a",
-      "source": "autoscout24",
-      "title": "Model Y Premium Long Range AWD",
-      "version": "Long Range",
-      "juniper": true,
-      "price": 52999,
-      "firstReg": "9/2025",
-      "km": 4227,
-      "country": "DE",
-      "town": "Berlin",
-      "plate": "B",
-      "seller": "Private seller",
-      "sellerType": "private",
-      "distanceKm": 790,
-      "hw4": "juniper",
-      "autopilot": null,
-      "photo": "https://prod.pictures.autoscout24.net/listing-images/e743b9a1-cce7-411f-a0ca-6dd047296e2a_e6f644ec-aac6-408d-a7ae-ac42cb5798d6.jpg/720x540.webp",
-      "swPhoto": null,
-      "notes": [
-        "Ultra Red Juniper, black interior, tow bar, bought from Tesla; seller is leaving for Cape Town",
-        "FSD is a 99 €/month subscription the seller has active; it does not transfer with the car",
-        "Ad says the seller's company bought it, so a 19 % VAT invoice is possible (44 950 € net); warranty to 9/2029, battery and drive to 9/2033"
-      ],
-      "vatInvoice": true,
-      "firstSeen": "2026-12-28",
-      "priceWas": {
-        "price": 53499,
-        "until": "2026-12-28"
-      }
     }
   ],
   "leftOut": [
@@ -503,7 +471,7 @@
   "run": {
     "toolCalls": 16,
     "sources": 11,
-    "listingsOpened": 5,
+    "listingsOpened": 4,
     "tokensLowK": 20,
     "tokensHighK": 35
   },
