@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "cars": [
     {
       "id": "chemnitz-8-2024",
@@ -260,7 +260,7 @@
       "title": "Model Y Launch Series AWD",
       "version": "Long Range",
       "juniper": true,
-      "price": 52500,
+      "price": 51900,
       "firstReg": "3/2025",
       "km": 22000,
       "country": "SK",
@@ -276,12 +276,12 @@
       "notes": [
         "Launch series, first owner, imported, garaged, towbar and new winter wheels; ad says price is negotiable",
         "Ad no longer says Performance: it now says Launch series duomotor AWD, 513 hp, which matches Long Range AWD; VIN XP7YGCEK1SB609482",
-        "Ad says VAT can be deducted (maybe a company sale); price history: 57 900 €, 51 900 €, 52 900 €, 49 900 €, 52 900 €, now 52 500 €"
+        "Ad says VAT can be deducted (maybe a company sale); the price has moved between 49 900 € and 57 900 € since it was listed, now 51 900 €"
       ],
       "firstSeen": "2026-12-06",
       "priceWas": {
-        "price": 52900,
-        "until": "2026-12-21"
+        "price": 52500,
+        "until": "2026-12-30"
       }
     },
     {
@@ -445,6 +445,33 @@
         "Also on Bazoš.sk; the same phone number sits on several other car ads there, so the seller may be a trader"
       ],
       "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "wien-5-2025",
+      "url": "https://www.autoscout24.de/angebote/6ed0d22d-efaa-4e12-9dba-c61b0b70e4ff",
+      "source": "autoscout24",
+      "title": "Model Y Long Range AWD",
+      "version": "Long Range",
+      "juniper": true,
+      "price": 53000,
+      "firstReg": "5/2025",
+      "km": 29000,
+      "country": "AT",
+      "town": "Wien",
+      "plate": "W",
+      "seller": "Private seller",
+      "sellerType": "private",
+      "distanceKm": 80,
+      "hw4": "juniper",
+      "autopilot": null,
+      "photo": "https://prod.pictures.autoscout24.net/listing-images/6ed0d22d-efaa-4e12-9dba-c61b0b70e4ff_1255ffc6-d99b-454f-b4c2-3000b1153b9c.jpg/720x540.webp",
+      "swPhoto": null,
+      "notes": [
+        "Grey Juniper, black interior, Vienna plates; photos show no damage",
+        "The seller has it on a lease and wants to hand it over at the end of February because of a company car; ad has only two lines",
+        "Ask whether this is a sale or a lease takeover, and for the VIN and the lessor's payoff letter; about 1 hour from Bratislava"
+      ],
+      "firstSeen": "2026-12-31"
     }
   ],
   "leftOut": [
@@ -465,15 +492,16 @@
     "Bazoš.cz: a new 2024 Performance AWD in Znojmo (955 000 Kč, about 39 140 €, 61 500 km, Berlin-built, ad says HW4) gives no registration month; not listed, worth a look",
     "Bazoš.cz: other Model Y ads are accessories, RWD, 2022–2023 cars, cars from before 8/2024 or over 70 000 km",
     "AutoScout24: a black 5/2026 car in Bergheim (AT, 12 500 km, 41 900 €) does not say which version or drivetrain it is, so it cannot be shown to be AWD",
-    "Bazoš.sk and Bazoš.cz: a Galanta dealer ad for a 2025 Long Range AWD Juniper (47 100 € without VAT, about 57 900 € with 23 % VAT) says the car is still in transit with no mileage given; over the limit and not in stock, so not listed"
+    "Bazoš.sk and Bazoš.cz: a Galanta dealer ad for a 2025 Long Range AWD Juniper (47 100 € without VAT, about 57 900 € with 23 % VAT) says the car is still in transit with no mileage given; over the limit and not in stock, so not listed",
+    "AutoScout24: a white 4/2025 Dual AWD in Wuppertal (DE, 41 231 km, 39 990 €, dealer autohaus24) has no photos yet and describes an old-design car; not listed until photos show it is undamaged"
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 16,
+    "toolCalls": 22,
     "sources": 11,
-    "listingsOpened": 4,
-    "tokensLowK": 20,
-    "tokensHighK": 35
+    "listingsOpened": 6,
+    "tokensLowK": 30,
+    "tokensHighK": 50
   },
   "removed": []
 }
