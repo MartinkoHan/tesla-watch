@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "cars": [
     {
       "id": "chemnitz-8-2024",
@@ -254,37 +254,6 @@
       "firstSeen": "2026-12-06"
     },
     {
-      "id": "bratislava-3-2025",
-      "url": "https://www.autobazar.eu/en/detail/tesla-model-y-75kwh-performance-awd-340kw462hp-a/Ae2q3kLZim6/",
-      "source": "autobazar.eu",
-      "title": "Model Y Launch Series AWD",
-      "version": "Long Range",
-      "juniper": true,
-      "price": 51900,
-      "firstReg": "3/2025",
-      "km": 22000,
-      "country": "SK",
-      "town": "Bratislava",
-      "plate": "BA",
-      "seller": "Private seller",
-      "sellerType": "private",
-      "distanceKm": 0,
-      "hw4": "juniper",
-      "autopilot": null,
-      "photo": "https://img.autobazar.eu/foto/MTIwMHg5MDAvZmlsdGVyczpxdWFsaXR5KDg1KTpmb3JtYXQoanBnKS9hZXU=/cs9uliLZk_fss?st=d7VvWSYqo98HOLYlmcWkXmGmwWVYoNP6hbo1dUW9lUA&ts=1796308902&e=0",
-      "swPhoto": null,
-      "notes": [
-        "Launch series, first owner, imported, garaged, towbar and new winter wheels; ad says price is negotiable",
-        "Ad no longer says Performance: it now says Launch series duomotor AWD, 513 hp, which matches Long Range AWD; VIN XP7YGCEK1SB609482",
-        "Ad says VAT can be deducted (maybe a company sale); the price has moved between 49 900 € and 57 900 € since it was listed, now 51 900 €"
-      ],
-      "firstSeen": "2026-12-06",
-      "priceWas": {
-        "price": 52500,
-        "until": "2026-12-30"
-      }
-    },
-    {
       "id": "leonberg-3-2026",
       "url": "https://www.autoscout24.de/angebote/ea8c1a7b-0298-4b02-801c-c62ea6776fac",
       "source": "autoscout24",
@@ -492,16 +461,15 @@
     "Bazoš.cz: a new 2024 Performance AWD in Znojmo (955 000 Kč, about 39 140 €, 61 500 km, Berlin-built, ad says HW4) gives no registration month; not listed, worth a look",
     "Bazoš.cz: other Model Y ads are accessories, RWD, 2022–2023 cars, cars from before 8/2024 or over 70 000 km",
     "AutoScout24: a black 5/2026 car in Bergheim (AT, 12 500 km, 41 900 €) does not say which version or drivetrain it is, so it cannot be shown to be AWD",
-    "Bazoš.sk and Bazoš.cz: a Galanta dealer ad for a 2025 Long Range AWD Juniper (47 100 € without VAT, about 57 900 € with 23 % VAT) says the car is still in transit with no mileage given; over the limit and not in stock, so not listed",
-    "AutoScout24: a white 4/2025 Dual AWD in Wuppertal (DE, 41 231 km, 39 990 €, dealer autohaus24) has no photos yet and describes an old-design car; not listed until photos show it is undamaged"
+    "Bazoš.sk and Bazoš.cz: a Galanta dealer ad for a 2025 Long Range AWD Juniper (47 100 € without VAT, about 57 900 € with 23 % VAT) says the car is still in transit with no mileage given; over the limit and not in stock, so not listed"
   ],
   "notChecked": [],
   "run": {
-    "toolCalls": 22,
+    "toolCalls": 16,
     "sources": 11,
-    "listingsOpened": 6,
-    "tokensLowK": 30,
-    "tokensHighK": 50
+    "listingsOpened": 5,
+    "tokensLowK": 20,
+    "tokensHighK": 35
   },
   "removed": []
 }

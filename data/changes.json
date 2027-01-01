@@ -1,14 +1,59 @@
 {
-  "date": "2026-12-31",
-  "since": "2026-12-30",
-  "new": [
-    "wien-5-2025"
-  ],
-  "price": [
+  "date": "2027-01-01",
+  "since": "2026-12-31",
+  "new": [],
+  "price": [],
+  "sold": [
     {
       "id": "bratislava-3-2025",
-      "from": 52500
+      "url": "https://www.autobazar.eu/en/detail/tesla-model-y-75kwh-performance-awd-340kw462hp-a/Ae2q3kLZim6/",
+      "source": "autobazar.eu",
+      "title": "Model Y Launch Series AWD",
+      "version": "Long Range",
+      "juniper": true,
+      "price": 51900,
+      "firstReg": "3/2025",
+      "km": 22000,
+      "country": "SK",
+      "town": "Bratislava",
+      "plate": "BA",
+      "seller": "Private seller",
+      "sellerType": "private",
+      "distanceKm": 0,
+      "hw4": "juniper",
+      "autopilot": null,
+      "photo": "https://img.autobazar.eu/foto/MTIwMHg5MDAvZmlsdGVyczpxdWFsaXR5KDg1KTpmb3JtYXQoanBnKS9hZXU=/cs9uliLZk_fss?st=d7VvWSYqo98HOLYlmcWkXmGmwWVYoNP6hbo1dUW9lUA&ts=1796308902&e=0",
+      "swPhoto": null,
+      "notes": [
+        "Launch series, first owner, imported, garaged, towbar and new winter wheels; ad says price is negotiable",
+        "Ad no longer says Performance: it now says Launch series duomotor AWD, 513 hp, which matches Long Range AWD; VIN XP7YGCEK1SB609482",
+        "Ad says VAT can be deducted (maybe a company sale); the price has moved between 49 900 € and 57 900 € since it was listed, now 51 900 €"
+      ],
+      "firstSeen": "2026-12-06",
+      "priceWas": {
+        "price": 52500,
+        "until": "2026-12-30"
+      },
+      "countryName": "Slovakia",
+      "fees": 33,
+      "transport": 0,
+      "newForTax": false,
+      "vat": 0,
+      "vatWorst": null,
+      "vatBest": null,
+      "vatNote": null,
+      "total": 51933,
+      "totalWorst": null,
+      "totalBest": null,
+      "overCap": 0,
+      "hw4Label": "HW4 (every Juniper has it)",
+      "hw4Tone": "good",
+      "apLabel": "FSD not mentioned",
+      "apTone": "plain",
+      "modelLabel": "Juniper",
+      "sellerLabel": "Private seller",
+      "isNew": false,
+      "removedReason": null
     }
-  ],
-  "sold": []
+  ]
 }
