@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "cars": [
     {
       "id": "chemnitz-8-2024",
@@ -198,33 +198,6 @@
         "Seller prefers a Raiffeisenbank leasing takeover; no VAT deduction"
       ],
       "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "kosice-7-2025",
-      "url": "https://www.autobazar.eu/en/detail/tesla-model-y-75kwh-long-range-awd-258kw351hp-a/Ae2y4fQPFDR/",
-      "source": "autobazar.eu",
-      "title": "Model Y Long Range AWD 75 kWh",
-      "version": "Long Range",
-      "juniper": true,
-      "price": 54990,
-      "firstReg": "7/2025",
-      "km": 24000,
-      "country": "SK",
-      "town": "Košice",
-      "plate": "KE",
-      "seller": "Michal (dealer)",
-      "sellerType": "dealer",
-      "distanceKm": 0,
-      "hw4": "juniper",
-      "autopilot": null,
-      "photo": "https://img.autobazar.eu/foto/MTIwMHg5MDAvZmlsdGVyczpxdWFsaXR5KDg1KTpmb3JtYXQoanBnKS9hZXU=/fqmUj-aKu_fss?st=ND84p5j9wExfhyF3wRH6i98nZFKxNmn5P5Nr0Bpj5sQ&ts=1793908388&e=0",
-      "swPhoto": null,
-      "notes": [
-        "First owner, full service history, under warranty",
-        "45 520 € if you can deduct VAT",
-        "Was gone from Autobazar on 4 Dec and is live again; seller and price unchanged"
-      ],
-      "firstSeen": "2026-12-05"
     },
     {
       "id": "lucenec-3-2025",
